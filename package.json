@@ -1,0 +1,16 @@
+{
+  "name": "nsupit-template",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "watchTailwindCSS": "tailwindcss -i ./input.css -o ./css/style.css --watch",
+    "buildTailwindCSS": "tailwindcss -i ./input.css -o ./css/style.css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.4"
+  },
+  "description": ""
+}

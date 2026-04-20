@@ -1,0 +1,248 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        font-family:  'Roboto', sans-serif;
+      }
+
+    .h1-tvrtke {
+        @apply leading-tight font-semibold;
+        font-size: 2.6rem;
+    }
+}
+
+@layer components {
+    .body {
+        background-image: url("../slike-gruntek/pozadina-paprike.png");
+        background-position: center;
+        background-repeat: repeat-y;
+        background-attachment: fixed;
+    }
+
+    .container-all {
+        width: 1170px;
+        @apply mx-auto rounded-b-2xl;
+    }
+
+    .container-recept {
+        width: 900px;
+        @apply mx-auto;
+    }
+
+    .container-all-img {
+        width: 900px;
+        @apply mx-auto rounded-b-2xl;
+    }
+
+    .bg-recenzija {
+        @apply py-16 rounded-3xl;
+        background-color: rgba(0, 0, 0, 0.3);
+    }
+
+    /* NAVIGATION */
+
+    .hamburger-icon {
+        @apply cursor-pointer text-3xl text-primary lg-1:hidden;
+    }
+
+    .hamburger-icon-tvr {
+        @apply cursor-pointer text-3xl text-tomatoes lg-1:hidden;
+    }
+    
+    .nav {
+        @apply absolute top-full left-0 right-0 z-10 flex-col hidden peer-checked:flex bg-base lg-1:bg-transparent lg-1:block lg-1:text-sm lg-1:flex-row lg-1:relative;
+    }
+
+    .nav-a {
+        @apply uppercase text-primary font-semibold p-4 border-b-1 border-primary lg-1:border-none lg-1:p-5;
+    }
+
+    .nav-a__transition {
+        @apply hover:text-primary-dark transition duration-300 ease-in-out;
+    }
+
+    .nav-a__dark {
+        @apply bg-btn-dark hover:bg-btn-dark-hvr transition duration-300 ease-in-out text-white lg-1:rounded-full lg-1:px-8 lg-1:py-2 lg-1:mx-1;
+    }
+
+    .nav-a__dark-tvr {
+        @apply bg-tomatoes hover:bg-tvrtke hover:text-tomatoes transition duration-300 ease-in-out text-black lg-1:rounded-full lg-1:px-8 lg-1:py-2 lg-1:mx-1;
+    }
+
+    .nav-a__light {
+        @apply bg-btn-light hover:bg-btn-light-hvr transition duration-300 ease-in-out text-white lg-1:rounded-full lg-1:px-8 lg-1:py-2 lg-1:mx-1;
+    }
+
+    .nav-a__light-tvr {
+        @apply bg-btn-light hover:bg-btn-light-hvr transition duration-300 ease-in-out text-tomatoes lg-1:rounded-full lg-1:px-8 lg-1:py-2 lg-1:mx-1;
+    }
+
+    .cart {
+        @apply w-8 h-8;
+    }
+
+    .transparent {
+        background-color: rgba(226, 224, 214, 0.8);
+    }
+
+    /* BUTTON */
+
+    .btn {
+        @apply bg-primary uppercase text-white rounded-full text-center;
+    }
+
+    .btn-1 {
+        @apply py-4 mx-auto md:hidden font-medium w-72;
+    }
+
+    .btn-2 {
+        @apply py-2 text-xs w-32 font-normal mb-4 lg-1:py-3 lg-1:text-sm lg-1:w-36;
+    }
+
+    .btn-3 {
+        @apply py-3 font-normal mb-4 text-sm w-36 px-3;
+    }
+
+    .btn-4 {
+        @apply uppercase text-sm border-1 px-6 py-2 rounded-full;
+    }
+
+    .btn-5 {
+        @apply py-3 font-normal mb-4 text-sm w-40;
+    }
+
+    .btn-6 {
+        @apply py-4 mx-auto font-medium w-72 md:text-lg;
+    }
+
+    .btn-7 {
+        @apply py-4 font-medium w-44 md:text-lg;
+    }
+
+    .btn-8 {
+        @apply py-2 font-normal mb-4 text-sm w-36 px-4;
+    }
+
+    .btn-9 {
+        @apply font-medium w-32 md:text-lg py-3;
+    }
+
+    .btn-10 {
+        @apply hidden md:block uppercase text-tomatoes bg-tvrtke rounded-full text-center font-medium w-72 md:text-xl py-3 absolute bottom-20 left-1/2 transform -translate-x-1/2;
+    }
+
+    .btn-11 {
+        @apply bg-white w-14 border-3 border-primary p-small;
+    }
+
+    /* ACCORDION */
+
+    .accordion-header {
+        @apply text-center;
+    }
+
+    .accordion-header-1 {
+        @apply pb-2 text-left cursor-pointer text-3xl font-bold lg-1:text-4xl lg-1:text-left lg-1:pb-5;
+    }
+
+    .accordion-header-2 {
+        @apply text-xl font-bold text-left lg:text-2xl;
+    }
+
+    .accordion-item-1 {
+        @apply border-b-2 border-primary font-bold;
+    }
+
+    .accordion-item-2 {
+        @apply border-b-3 border-primary font-bold;
+    }
+
+    .accordion-content__p {
+        @apply mt-3 mb-5 text-lg lg-1:text-2xl lg-1:mt-0;
+    }
+
+    .accordion-content__p1 {
+        @apply text-center font-normal my-3;
+        font-size: 1rem;
+        line-height: 1.3;
+    }
+
+    .accordion-content__p2 {
+        @apply text-center font-normal;
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .accordion-content__p3 {
+        font-size: 1rem;
+        line-height: 1.5;
+        @apply text-left font-normal md-3:text-xl;
+    }
+
+    .accordion-content__p4 {
+        @apply font-normal text-left mb-5;
+    }
+
+    /* CAROUSEL */
+
+    .recenzije-bg {
+        background-image: url(../slike-gruntek/salata.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+
+    .bg-carousel {
+        background-color: rgba(7, 129, 65, 0.52);
+    }
+
+
+    /* PROGRESS */
+
+    .crta {
+        @apply w-36 h-1 bg-primary md-2:w-56 lg-1:w-72;
+    }
+
+    .crta-1 {
+        @apply w-20 h-1 bg-primary md-2:w-0; 
+    }
+
+    .krug {
+        @apply w-3 h-3 rounded-full bg-primary;
+    }
+
+    /* CARD */
+
+    .card {
+        @apply flex flex-col justify-center items-center px-10 py-11 rounded-bl-3xl rounded-t-3xl mb-7 max-w-80;
+    }
+
+    .card-tvrtke {
+        @apply border-3 border-tomatoes;
+    }
+
+    .card-title {
+        @apply text-card-ttl leading-tight font-bold text-center pt-8;
+    }
+
+    .card-text {
+        @apply text-2xl font-bold text-center pt-5 pb-8;
+    }
+
+    .card-list {
+        @apply pt-6 font-bold;
+    }
+
+
+
+}
+
+@layer utilities {
+
+    .grid-col-contact {
+        grid-template-columns: repeat(1, 1.6fr 1fr);
+    }
+
+}

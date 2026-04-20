@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Česta pitanja :: Moj Gruntek</title>
+
+    <script src="https://kit.fontawesome.com/eb55aa591b.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body class="body bg-tomatoes">
+    <header class="fixed top-0 z-20 w-full">
+        <div class="flex justify-between items-center transparent px-4 lg-1:px-7 py-6 relative lg-1:container-all z-20">
+                <a href="glavna.html">
+                    <img class="w-32 h-auto md:w-48" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+                </a>
+                <div class="flex flex-row gap-6 lg-1:items-center">
+                    <input type="checkbox" id="menu-toggle" class="peer hidden">
+                    <label for="menu-toggle" class="hamburger-icon">
+                        <i class="fa-sharp fa-solid fa-bars"></i>
+                    </label>
+                    <nav class="nav">
+                        <a class="nav-a nav-a__transition" href="pretplata.html">Pretplati se</a>
+                        <a class="nav-a nav-a__transition" href="gruntologija.html">Gruntologija</a>
+                        <a class="nav-a nav-a__transition" href="recepti.html">Moja kuhinja</a>
+                        <a class="nav-a nav-a__transition" href="kontakt.html">Naša priča</a>
+                        <a class="nav-a nav-a__dark" href="tvrtke.html">Za tvrtke</a>
+                        <a class="nav-a nav-a__light" href="moj-vrt.html">Moj vrt</a>
+                    </nav>
+            
+                    <a href="#">
+                        <img class="cart" src="./slike-gruntek/shopping_cart.svg" alt="">
+                    </a>
+                </div>
+        </div>
+    </header>
+
+    <div class="w-full rounded-bl-large">
+        <img class="w-full h-400 object-cover rounded-bl-large md:h-650 max-w-2000 mx-auto" src="./slike-gruntek/moja-kuhinja/pitanja.jpg" alt="">
+        <div class="lg-1:relative lg-1:container-all">
+            <div class="absolute z-10 top-32 right-0 mx-4 md:top-80 lg-1:-top-96 md-3:w-750 md-3:right-1/4 lg-1:right-96">
+                <div class="text-white py-8 w-full rounded-bl-3xl rounded-t-3xl p-4 sm-2:pr-32 md:pr-44">
+                    <h1 class="text-4xl md:text-5xl leading-snug md:leading-normal font-semibold lg-1:text-6xl">Tvoja tjedna košarica puna vitamina</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="mt-24 text-primary px-4 lg-1:container-all">
+        <h1 class="text-4xl font-bold text-center md:text-6xl">Česta pitanja</h1>
+
+        <div class="md-3:grid md-3:grid-cols-2 md-3:gap-7">
+            <div class="mt-16">
+                <div>
+                    <h2 class="text-4xl font-semibold mb-6">Uzgoj & povrće</h2>
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header1">Tko brine o sadnji i uzgoju povrća?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content1">
+                            <p class="accordion-content__p4">Gruntek je pod nadzorom našeg stručnog tima koji se brine o svakom koraku u procesu uzgoja. Vodstvo nad proizvodnjom preuzima agronomka Ines Dundović, koja je svoj status stekla uzgojem visoko kvalitetnog povrća. Ines je već uzgajala povrće po najvišim međunarodnim standardima, a sada, sa Gruntekom, ulazi i u ekološki nadzor.</p>
+                            <p class="accordion-content__p4">Naš tim nadzire sve faze proizvodnje i osigurava da se u našim vrtovima ne koriste pesticidi ni herbicidi, što doprinosi očuvanju okoliša i kvaliteti našeg povrća. Osim toga, tim uključuje i osoblje koje se brine o održavanju i uređivanju vrtova kako bi osigurali njihovu kvalitetu i produktivnost.</p>
+                            <p class="accordion-content__p4">Možda najjasniji pokazatelj kvalitete bit će stalne analize povrća, koje će pretplatnicima u realnom vremenu potvrđivati kvalitetu povrća, odnosno konkretnije, odsutnost pesticida na tlu, lišću i plodovima.</p>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header2">Mogu li sam/sama saditi povrće na svom vrtu?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content2">
+                            <p class="accordion-content__p4">Naša usluga trenutno ne omogućava korisnicima samostalno saditi povrće na vrtovima Grunteka. Proces sadnje i uzgoja povrća je pod nadzorom stručnog tima Grunteka kako bismo osigurali dosljednu kvalitetu i iskustvo za naše korisnike. Ovaj pristup omogućava optimalne uvjete za rast i razvoj povrća te osigurava najkvalitetnije proizvode bez potrebe za vlastitim ulaganjem vremena i znanja u proces uzgoja.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header3">Koje povrće mogu odabrati?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content3">
+                            <p class="accordion-content__p4">U našim paketima trenutno imate 25+ raznovrsnih povrtnih kultura koje se sezonski dostavljaju u skladu s njihovim vremenom uzgoja. Gruntek Premium vrt omogućuje vam dodatnu fleksibilnost kroz mogućnost odabira željenih povrtnih kultura.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header4">Od kuda dolazi sjeme koje se sadi na vrtovima?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content4">
+                            <p class="accordion-content__p4">Sjeme koje se koristi za sadnju na našim vrtovima nabavljamo iz pouzdanih izvora. Kroz naš proces uzgoja, pažljivo biramo visokokvalitetno sjeme koje je prilagođeno našim klimatskim uvjetima. Naš pristup uzgoju naglašava važnost zaštite tla i prirodne obrade, te promiče bioraznolikost kako bismo osigurali zdrav i prirodan urod.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header5">Kako se povrće štiti od nametnika?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content5">
+                            <p class="accordion-content__p4">Na Grunteku se koriste različite metode zaštite koje su usklađene s principima očuvanja okoliša. Umjesto korištenja štetnih kemikalija, koristimo organska gnojiva koja poboljšavaju kvalitetu tla i potiču zdrav rast biljaka. Također, koristimo biološku zaštitu koja uključuje prirodne neprijatelje štetnika, kao što su korisni kukci. Naš tim dokumentira sve procese na Grunteku, pružajući vam transparentnost i uvid u sve aktivnosti putem vašeg korisničkog sučelja.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header6">Čemu služe staklenici na Grunteku?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content6">
+                            <p class="accordion-content__p4">Staklenici na Grunteku imaju ključnu ulogu u uzgoju zdravih i snažnih presadnica. Naši poljoprivrednici pažljivo njeguju presadnice u staklenicima kako bi osigurali optimalne uvjete za njihov rast i razvoj. Kada presadnicama dođe vrijeme za presađivanje, selimo ih iz staklenika i sadimo ih u vrtove, gdje se prepuštaju prirodnom ciklusu rasta i razvoja.</p>
+                            <p class="accordion-content__p4">Zimi obrađujemo tlo i pripremamo se za iduću sezonu. Na Grunteku povrće ne raste u plastenicima i staklenicima koji se griju na lož ulje ili naftu što zagađuje okoliš, a zaštita okoliša naš je glavni zadatak.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header7">Na koji način se povrće skladišti prije preuzimanja?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content7">
+                            <p class="accordion-content__p4">Nakon berbe rano ujutro, svježe ubrano povrće odmah se stavlja u posebno klimatiziranu prostoriju koja održava optimalnu temperaturu. Ova temperatura je pažljivo kontrolirana kako bi se osiguralo da povrće ostane svježe i mirisno sve do trenutka preuzimanja. Na taj način garantiramo da će vaše povrće zadržati svoju svježinu i visoku kvalitetu čak i prije nego što ga preuzmete</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header8">Koliko traje pretplata?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content8">
+                            <p class="accordion-content__p4">Minimalno trajanje ugovorne obaveze je 12 mjeseci. Odlučili smo kreirati ovakav oblik pretplate kako bismo olakšali financijski teret našim korisnicima, omogućujući im stabilnost u plaćanju i predvidljivost u budžetu. Razlog za to je što se radi o dugoročnom planu. S obzirom na prirodu procesa uzgoja i održavanja kvalitete povrća, potrebno je osigurati stabilnost i kontinuitet. Na taj način, korisnici mogu računati na redovitu opskrbu svježim i ukusnim povrćem tijekom sezone.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header9">Što ako u određenom tjednu nisam u mogućnosti preuzeti dostavu povrća?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content9">
+                            <p class="accordion-content__p4">Vaša udobnost nam je važna! Ako se dogodi da niste u mogućnosti preuzeti svoju dostavu povrća u planiranom tjednu, nudimo vam fleksibilnost da promijenite adresu dostave prema vašim potrebama. Tako vaše svježe povrće može biti dostavljeno pred vrata vašeg doma, kod vaših prijatelja u Zagrebu ili može biti preuzeto na našim punktovima u Rijeci, Opatiji i Varaždinu. Nadalje, kako bismo aktivno sudjelovali u smanjenju otpada hrane, trudimo se da nijedan komad povrća ne završi u otpadu. Vaša kašeta povrća također može biti donirana dječjim domovima ili pučkim kuhinjama, omogućujući vam da podijelite svoju sreću s drugima. Vaša udobnost i podrška u očuvanju okoliša su naši prioriteti!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header10">Kako da budemo sigurni da je to stvarno ekološki uzgoj?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content10">
+                            <p class="accordion-content__p4">Naše povrće prolazi kroz rigorozne testove kako bismo osigurali njegovu čistoću i kvalitetu. Sve povrtne kulture pažljivo se testiraju kako bi se osiguralo da nisu tretirane kemijskim pesticidima i herbicidima. Naš stručni tim poljoprivrednika, vođen tehnologinjom Ines Dundović, posvećen je održavanju visokih standarda kroz svaki korak procesa uzgoja. Ako želite, uvijek ste dobrodošli osobno posjetiti Gruntek i uvjeriti se u naše prakse i kvalitetu. Vaša sigurnost i povjerenje su od najveće važnosti za nas!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header11">Imate li voće?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content11">
+                            <p class="accordion-content__p4">Naša ponuda ograničena je na slatke poslastice poput lubenica i dinja. Naš glavni fokus i dalje ostaje na raznolikom asortimanu povrća koje nudimo. Ako imate bilo kakvih pitanja ili želite saznati više, slobodno nas kontaktirajte!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header12">Što znači prosječna težina košarice u određenom paketu?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content12">
+                            <p class="accordion-content__p4">Prosjek težine košarice u određenom paketu predstavlja prosječnu težinu povrća tijekom cijele sezone. Na početku sezone, kada su dominantne lisnate kulture poput salate i blitve, košarice mogu biti manje jer takvo povrće ima manju težinu. Međutim, kako sezona napreduje, teže povrtne kulture poput rajčica, paprika, tikvica postaju dostupne, što rezultira težim košaricama. Dakle, nazivamo je prosječnom težinom jer kad se zbroje težine svih košarica tijekom sezone, dobivamo prosjek koji odražava raznolikost i dinamiku dostupnog povrća.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header13">Mogu li se neke kulture izostaviti iz košarice jer ih ne smijem ili ne želim jesti?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content13">
+                            <p class="accordion-content__p4">Za korisnike Gruntek Mini i Maxi paketa, izbor povrća nije moguć u tjednim dostavama. U Mini i Maxi paketu dostavit ćemo vam košaricu sezonskog miksa koji sadrži raznovrstan izbor povrća sukladan trenutnoj zrelosti povrtnih kultura.
+                            </p>
+                            <p class="accordion-content__p4">Ukoliko koristite Premium paket, imate mogućnost izostavljanja određenih kultura iz košarice koje ne želite ili ne smijete konzumirati.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header14">Mogu li birati povrće u svojoj tjednoj košarici?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content14">
+                            <p class="accordion-content__p4">Ako koristite Premium paket, svakako! Međutim, u slučaju ostalih paketa, nažalost, biranje povrća nije moguće. U tom slučaju, možda biste mogli razmisliti o poklanjanju viška povrća susjedima ili prijateljima.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header15">Kako radimo narudžbe?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content15">
+                            <p class="accordion-content__p4">Narudžba se radi svaki tjedan kako bismo spriječili nepotrebni food waste i osigurali da nijedan komad povrća ne završi u otpadu. Također, biranje adrese ili punkta za dostavu košarice potvrđuje vašu narudžbu za nadolazeći tjedan. Korisnici PREMIUM vrtova mogu odabrati koje povrće (kulture koje su u tom trenu zrele) žele u svojim košaricama za sljedeći tjedan.</p>
+                            <p class="accordion-content__p4">Ulaskom u sučelje sa svojim login podacima birate na koju adresu/punkt želite da Vam se isporuči košarica i time potvrđujete svoju narudžbu za nadolazeći tjedan. Korisnici PREMIUM vrtova imaju dodatan korak u kojem mogu odabrati koje povrće žele u svojim košaricama za sljedeći tjedan.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header16">Dolazak na Gruntek?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content16">
+                            <p class="accordion-content__p4">Na Grunteku smo transparentni i uvijek otvoreni za posjetitelje. Slobodno nas posjetite i istražite našu oazu svježeg povrća i prirode. Naši Gruntovčani su uvijek spremni za srdačan doček i na vaša pitanja. Molimo vas samo da nas unaprijed obavijestite telefonom ili putem e-pošte na info@mojgruntek.hr nekoliko dana unaprijed kako bismo mogli obavijestiti kolege na vrtovima o vašem dolasku i pripremiti se za vaš posjet.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header17">U čemu se dostavlja povrće?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content17">
+                            <p class="accordion-content__p4">Povrće se dostavlja u ekološki prihvatljivim drvenim košaricama, poznatima kao kašete. Nakon svake dostave, poželjno je da vratite košarice kako bismo ih ponovno upotrijebili i aktivno sudjelovali u smanjenju otpada i očuvanju okoliša.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header18">Imate li u ponudi začinsko bilje?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content18">
+                            <p class="accordion-content__p4">U ponudi nemamo začinsko bilje.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header19">Mogu li podijeliti košarice s drugim članovima obitelji ili prijateljima?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content19">
+                            <p class="accordion-content__p4">Svakako! Troškove i povrće dijelite onako kako vam najviše odgovara - jedan korisnički račun, jedna cijena i jedna dostava svakog tjedna. Svaki tjedan imate mogućnost odabrati željenu adresu dostave, pa čak iako vaš prijatelj ili član obitelji živi u drugom gradu poput Rijeke, Opatije ili Varaždina, dok vi boravite u Zagrebu.</p>
+                            <p class="accordion-content__p4">Međusobno se dogovarate o načinu plaćanja pretplate te rasporedu dostave tjedne košarice. Važno je napomenuti da nije moguće podijeliti košaricu na pola - dostavljamo cijelu košaricu svakom korisniku. No, sami možete odabrati način podjele, primjerice jedan tjedan dostava ide jednom korisniku, drugi drugom; ili dostava na poslovnu adresu gdje možete podijeliti košaricu s kolegama. Bitno nam je osigurati da ste svaki tjedan opskrbljeni najkvalitetnijim povrćem!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header20">Kako znam što ću dobiti u tjednoj košarici?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content20">
+                            <p class="accordion-content__p4">Kada se bliži vrijeme berbe, redovito komuniciramo s našim korisnicima kako bismo ih obavijestili o sastavu tjedne košarice. Također, naš direktor, poznat kao GrunTino, redovito priprema video najave za tjedne košarice. Ovi videi pružaju uvid u sadržaj sljedeće dostave, omogućavajući vam da unaprijed planirate svoje obroke i iskoristite svježe povrće na najbolji mogući način.</p>
+                            <p class="accordion-content__p4">U korisničkom sučelju koje smo posebno dizajnirali za naše korisnike, možete pronaći detaljan popis svih povrtnih kultura koje trenutno imamo u ponudi, uz informacije o njihovom stupnju zrelosti. Sve ovo možete pronaći na našoj web stranici, a također ćemo vas redovito obavještavati putem e-pošte o svim novostima i dostupnim opcijama. Ako imate dodatnih pitanja ili trebate pomoć, uvijek smo tu za vas!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header21">Zašto se plaća pretplata svih 12 mjeseci u godini, a povrće stiže samo od travnja do studenog?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content21">
+                            <p class="accordion-content__p4">Povrće s Grunteka ne nabavlja se na veleprodajnim tržnicama i hladnjačama po aktualnim tržišnim cijenama - te cijene variraju i generalno stalno rastu. Pretplatom je osigurano da proizvođač zna tko su mu kupci i koliko ih ima, da se za njih osigura najsvježije ubrano povrće, isti dan kad se dostavlja. A pošto se trošak kupcu ne mijenja po najmanje 12 mjeseci, kupac ne plaća više, bez obzira na stanje na tržištu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-16">
+                <div>
+                    <h2 class="text-4xl font-semibold mb-6">Dostava</h2>
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header22">Koliko iznosi pretplata?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content22">
+                            <p class="accordion-content__p4">Pretplata na usluge Grunteka nudi tri različita paketa: Gruntek Mini, Gruntek Maxi i Gruntek Premium.</p>
+                            <p class="accordion-content__p4 mb-0">Gruntek MINI</p>
+                            <ul class="font-normal mb-4">
+                                <li>• Cijena pretplate: 59 EUR mjesečno.</li>
+                                <li>• Ovaj paket uključuje jednogodišnju pretplatu na mješavinu sezonskog povrća.</li>
+                                <li>• Prosječna težina dostavljene košarice je 6 kg/tjedno.</li>
+                                <li>• Predviđeno je 24 isporuke po sezoni.</li>
+                                <li>• Paket uključuje mogućnost dostave košarice na adresu ili na punkt te slatki dodatak (lubenicu i dinju).</li>
+                            </ul>
+                            <p class="accordion-content__p4 mb-0">Gruntek MAXI</p>
+                            <ul class="font-normal mb-4">
+                                <li>• Cijena pretplate: 69 EUR mjesečno.</li>
+                                <li>• Ovaj paket uključuje jednogodišnju pretplatu na mješavinu sezonskog povrća.</li>
+                                <li>• Prosječna težina dostavljene košarice je 10 kg/tjedno.</li>
+                                <li>• Predviđeno je 24 isporuke po sezoni.</li>
+                                <li>• Paket također uključuje mogućnost dostave košarice na adresu ili na punkt te slatki dodatak (lubenicu i dinju).</li>
+                            </ul>
+                            <p class="accordion-content__p4 mb-0">Gruntek PREMIUM</p>
+                            <ul class="font-normal mb-4">
+                                <li>• Cijena pretplate: 79 EUR mjesečno.</li>
+                                <li>• Ovaj paket uključuje jednogodišnju pretplatu na povrće po vašem izboru.</li>
+                                <li>• U paketu imate mogućnost odabrati minimalno 5 do maksimalno 10 različitih vrsta povrtnih kultura za tjednu dostavu (od 25+ kroz sezonu).</li>
+                                <li>• Prosječna težina dostavljene košarice je 10 kg/tjedno.</li>
+                                <li>• Paket također uključuje mogućnost dostave košarice na adresu ili na punkt te slatki dodatak (lubenicu i dinju).</li>
+                                <li>• Mogućnost odabira vrsta povrća za dostavu na tjednoj bazi.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header23">Koji su načini plaćanja?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content23">
+                            <p class="accordion-content__p4">Postoje dva načina plaćanja za Gruntek:</p>
+                            <p class="accordion-content__p4 mb-0">1. Pretplata (Subscription):</p>
+                            <ul class="font-normal mb-4">
+                                <li>• Pretplata se ugovara na godinu dana, a plaća se mjesečno.</li>
+                                <li>• Prilikom online plaćanja, pri prvoj kupnji, plaćate prvu ratu pretplate. Sve ostale rate se automatski skidaju s vašeg računa svaki mjesec, sukladno datumu ugovaranja pretplate.</li>
+                            </ul>
+                            <p class="accordion-content__p4 mb-0">2. Jednokratna uplata na transakcijski račun:</p>
+                            <ul class="font-normal mb-4">
+                                <li>• Korisnici mogu izvršiti jednokratnu uplatu na transakcijski račun.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header24">Područje dostave?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content24">
+                            <p class="accordion-content__p4">Trenutno nudimo mogućnost dostave na kućnu adresu i dostavne punktove na području Grada Zagreba i zagrebačke županije.</p>
+                            <p class="accordion-content__p4">Dostavni punktovi za Zagreb su:</p>
+                            <ul class="font-normal mb-4">
+                                <li>• Parking kod KRAŠ-a</li>
+                                <li>• Južni parking Zagrebačkog velesajma</li>
+                                <li>• Parking kod SKY OFFICE-a u Rudešu</li>
+                            </ul>
+                            <p class="accordion-content__p4">Za područje Rijeke, Opatije i okolice te Varaždina organizirali smo dostavu na punktove za preuzimanje:</p>
+                            <p class="accordion-content__p4">Dostavni punktovi za Rijeku i Opatiju su:</p>
+                            <ul class="font-normal mb-4">
+                                <li>• Preluk</li>
+                                <li>• Parking kod brodogradilišta 3. maj</li>
+                                <li>• Parking iznad Sveučilišnog kampusa (bivši Tenk)</li>
+                            </ul>
+                            <p class="accordion-content__p4">Dostavni punktovi za Varaždin su:</p>
+                            <ul class="font-normal mb-4">
+                                <li>• Tehnološki park Varaždin, Zagrebačka cesta</li>
+                            </ul>
+                            <p class="accordion-content__p4">Ako ste zainteresirani, možete nam se javiti na info@mojgruntek.hr kako bismo u skoroj budućnosti razmotrili ideju dodatnih dostavnih punktova i u vašoj županiji.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header25">Što ako u određenom tjednu nisam u mogućnosti preuzeti dostavu povrća?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content25">
+                            <p class="accordion-content__p4">Vaša udobnost nam je važna! Ako se dogodi da niste u mogućnosti preuzeti svoju dostavu povrća u planiranom tjednu, nudimo vam fleksibilnost da promijenite adresu dostave prema vašim potrebama. Tako vaše svježe povrće može biti dostavljeno pred vrata vašeg doma, kod vaših prijatelja u Zagrebu ili može biti preuzeto na našim punktovima u Rijeci, Opatiji i Varaždinu. Nadalje, kako bismo aktivno sudjelovali u smanjenju otpada hrane, trudimo se da nijedan komad povrća ne završi u otpadu. Vaša kašeta povrća također može biti donirana dječjim domovima ili pučkim kuhinjama, omogućujući vam da podijelite svoju sreću s drugima. Vaša udobnost i podrška u očuvanju okoliša su naši prioriteti!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header26">Postoje li dodatni troškovi?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content26">
+                            <p class="accordion-content__p4">Ne! U novim paketima sve je uključeno u cijenu, pa nema dodatnih troškova. Dostava je također uključena u pretplatu.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header27">Koliko dostava možemo očekivati u sezoni?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content27">
+                            <p class="accordion-content__p4">Dostavljamo svaki tjedan tijekom vegetativne sezone, koja traje od travnja do studenog. Jamčimo 24 dostave tijekom te sezone, uz mogućnost dodatnih besplatnih dostava ako postignemo izuzetno dobar urod. Važno je napomenuti da se ponekad može dogoditi da neka dostava bude preskočena radi održavanja zemljišta ili drugih neizbježnih okolnosti. U takvim situacijama, obavijestit ćemo Vas i prilagoditi raspored dostava kako bi se što bolje uklopili s vašim potrebama.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header28">Kada se vrše dostave?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content28">
+                            <p class="accordion-content__p4">Dostave se organiziraju tijekom cijelog tjedna, uključujući i vikend. Za područje Zagreba i okolice, dostave na vašu adresu provodimo kroz radni tjedan, dok su vikendom (subotom ujutro) organizirani punktovi diljem grada gdje možete osobno preuzeti svoju Gruntek košaricu. Točni termini dostave korisnicima se javljaju svaki tjedan kada se naprave dostavne rute.</p>
+                            <p class="accordion-content__p4">Dostave na punktove u Rijeci, Opatiji i Varaždinu organizirane su tijekom radnog dana (definirani dan u tjednu), poslijepodne, kako bi omogućili većem broju korisnika da preuzmu svoje košarice izvan radnog vremena.</p>
+                            <p class="accordion-content__p4">*Termini dostave mogu biti prilagođeni uz prethodni dogovor s dostavnom službom, ovisno o rasporedu isporuka.</p>
+                            <p class="accordion-content__p4">Na dan isporuke, u slučaju hitnosti ili poteškoća, možete se obratiti na sljedeće kontakte:</p>
+                            <p class="accordion-content__p4">Mail: info@locodels.hr</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:mt-4">
+                    <div class="accordion-item accordion-item-2 mb-2">
+                        <div class="flex flex-row justify-between mb-2 lg:mb-4">
+                            <h2 class="accordion-header accordion-header-2" id="header29">Što ako zaboravim naručiti košaricu?</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content29">
+                            <p class="accordion-content__p4">Ukoliko zaboravite naručiti vašu košaricu slobodno nam se javite na info@mojgruntek.hr, ako vas logistička služba može naknadno ubaciti u svoju rutu, ponuditi ćemo Vam mogućnost izvanredne narudžbe ili opciju dostave na vikend punktove po izboru. Ukoliko nam se ne javite u predviđenom vremenu za narudžbu tjedne košarice, vaša košarica automatski će biti preusmjerena u dječje domove ili pučke kuhinje.</p>
+                            <p class="accordion-content__p4">*Retroaktivna dostava košarica nije moguća.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="btn btn-6 mt-16 lg:mt-20">
+            <a href="pretplata.html">Tvoj vrt te čeka</a>
+        </div>
+    </main>
+
+
+    <footer class="px-4 mt-20 mb-5 text-primary text-lg font-semibold lg:flex lg:flex-wrap lg:gap-10 lg-1:container-all">
+        <div class="w-full h-1 bg-primary mb-10"></div>
+    
+        <div class="lg:flex lg:items-center lg:justify-between lg:w-full">
+            <img class="mb-4 lg:h-auto lg:w-44 lg:mb-auto" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+    
+            <nav class="flex flex-col gap-3 w-full leading-6 mb-8 md:grid md:grid-cols-2 md:gap-x-44 md:w-4/5 md:mx-auto  lg:w-3/5 lg:gap-x-4 lg:ml-8 lg:justify-items-center">
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="pretplata.html">Pretplati se</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="gruntologija.html">Gruntologija</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="recepti.html">Moja kuhinja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="kontakt.html">Priča o Grunteku</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="tvrtke.html">Za moderne tvrtke i sretne zaposlenike. Benefit koji se svima isplati.</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Česta pitanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Pravila privatnosti</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Opći uvjeti poslovanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="moj-vrt.html">Moj vrt</a>
+            </nav>
+    
+            <div class="flex flex-row justify-between border-3 border-primary rounded-full px-1 py-1 md:ml-auto md:w-1/2 lg:w-auto lg:mb-auto">
+                <input class="bg-transparent italic px-6" name="email" placeholder="E-mail za newsletter" type="text">
+                <div class="bg-primary flex justify-center items-center w-10 h-10 rounded-full">
+                    <i class="fa-solid fa-angle-right text-2xl text-white"></i>
+                </div>
+            </div>
+        </div>
+    
+        <div class="flex justify-between mt-10 lg:mt-0 lg:w-full lg:items-center">
+            <p id="copyright">© 2024 Gruntek.</p>
+            <div class="flex flex-row gap-4 text-xl">
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="hidden lg-2:fixed lg-2:top-36 lg-2:left-10 lg-2:flex lg-2:flex-col lg-2:gap-4 lg-2:items-center lg-2:justify-center-center lg-2:text-4xl lg-2:text-primary lg-2:transparent lg-2:w-20 lg-2:py-5 lg-2:rounded-full">
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><img src="./slike-gruntek/ikona-fixed.png" alt=""></a>
+    </div>
+
+    <div class="fixed bottom-0 w-full bg-tomatoes flex justify-center border-t-1 border-primary md:hidden">
+        <div class=" text-white flex flex-row gap-8 py-2 sm-2:w-96 sm-2:justify-between">
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-phone"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-envelope"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-arrow-up"></i></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

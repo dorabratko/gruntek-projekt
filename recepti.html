@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja kuhinja :: Moj Gruntek</title>
+
+    <script src="https://kit.fontawesome.com/eb55aa591b.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body class="body bg-tomatoes">
+    <header class="fixed z-20 w-full">
+        <div class="flex justify-between items-center transparent px-4 lg-1:px-7 py-6 relative lg-1:container-all z-20">
+                <a href="glavna.html">
+                    <img class="w-32 h-auto md:w-48" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+                </a>
+                <div class="flex flex-row gap-6 lg-1:items-center">
+                    <input type="checkbox" id="menu-toggle" class="peer hidden">
+                    <label for="menu-toggle" class="hamburger-icon">
+                        <i class="fa-sharp fa-solid fa-bars"></i>
+                    </label>
+                    <nav class="nav">
+                        <a class="nav-a nav-a__transition" href="pretplata.html">Pretplati se</a>
+                        <a class="nav-a nav-a__transition" href="gruntologija.html">Gruntologija</a>
+                        <a class="nav-a nav-a__transition" href="recepti.html">Moja kuhinja</a>
+                        <a class="nav-a nav-a__transition" href="kontakt.html">Naša priča</a>
+                        <a class="nav-a nav-a__dark" href="tvrtke.html">Za tvrtke</a>
+                        <a class="nav-a nav-a__light" href="moj-vrt.html">Moj vrt</a>
+                    </nav>
+            
+                    <a href="#">
+                        <img class="cart" src="./slike-gruntek/shopping_cart.svg" alt="">
+                    </a>
+                </div>
+        </div>
+    </header>
+
+    
+    <div class="lg-1:relative lg-1:container-all">
+        <div class="absolute z-10 top-48 right-0 mx-4 md:top-80 lg-1:mx-0">
+            <div class="text-primary transparent rounded-bl-3xl rounded-t-3xl p-4 md:px-7 md:py-8 max-w-500">
+                <h1 class="text-xl font-semibold mb-4 md:text-3xl">Dobrodošli u Gruntek kuhinju!</h1>
+                <p class="md:text-lg">Otkrijte ukusne recepte, kuharske savjete i kulinarsku inspiraciju u Gruntek kuhinji.</p>
+            </div>
+        </div>
+    </div>
+   
+
+    <div id="carousel" class="relative w-full max-w-2000 mx-auto">
+        <div class="relative z-0 overflow-hidden h-96 rounded-bl-large md:h-650">
+            <div class="carousel-slides absolute inset-0 flex transition-transform duration-500">
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/recepti/carousel-1.png" class="w-full h-full object-cover" alt="Slide 1">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/recepti/carousel-2.png" class="w-full h-full object-cover" alt="Slide 2">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/recepti/carousel-3.png" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/recepti/carousel-4.png" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2 gap-6">
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+        </div>
+    </div>
+    
+
+    <main class="text-primary mt-20 px-4 lg-1:container-all">
+        <div class="mb-14 lg-1:relative">
+            <h1 class="text-center text-4xl font-bold mb-7 lg-1:mb-10">Moja kuhinja</h1>
+            <div class="flex flex-row items-center gap-4 justify-center mb-6 lg-1:absolute lg-1:top-0 lg-1:right-0">
+                <div class="btn btn-7 ml-14 lg-1:ml-0">
+                    <a href="pretplata.html">Kategorije</a>
+                </div>
+                <div class="w-10 h-10 rounded-full bg-primary text-white flex justify-center items-center">
+                    <i class="fa-solid fa-angle-right text-3xl"></i>
+                </div>
+            </div>
+            <div class="text-center font-bold text-2xl">
+                <p class="mb-4">Svježe, organsko povrće je savršeno za sve vrste pripreme hrane; svježe, kuhano, pečeno, pohano... Uz tjednu dostavu Gruntek povrća pretplatnici mogu planirati dnevne obroke, i pouzdati se na najbolju kvalitetu namirnica.</p>
+                <p>Na našoj stranici pretplatnici mogu naći ukusne recepte za inspirativnu pripremu, ali i praktične savjete za skladištenje i smrzavanje.</p>
+            </div>
+        </div>
+
+        <div class="px-4 mb-4 flex flex-col justify-center items-center text-primary text-xl font-bold sm-2:grid sm-2:grid-cols-2 sm-2:gap-4 md:grid-cols-3 sm-2:w-full lg-1:grid-cols-4 lg-1:px-0">
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/1.jpg">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header1">Zapečeni komorač</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content1">
+                        <p class="accordion-content__p1">Koromač- samo začin ili nešto više? Ljekovita svojstva i sladak okus iz vašeg Grunteka</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="komorac.html">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/2.jpg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header2">Začini si doručak ukusnim namazom</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content2">
+                        <p class="accordion-content__p1">Tjedne dostave s Grunteka sve su obilnije, a namirnice i ljetna vrućina nisu najsretniji par. Povrće koje ne pojedemo možemo zamrznuti ili konzervirati, ali i biti kreativni.</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="namaz.html">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/3.png" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header3">Pečeni patlidžani u ulju</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content3">
+                        <p class="accordion-content__p1">Ekipa s Grunteka zna da je pravo vrijeme za pripremu zimnice, a prvi na redu su naši ekolološki patlidžani.</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="patlidzan.html">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/4.jpeg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header4">Smoothie od batata</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content4">
+                        <p class="accordion-content__p1">Zaljubljenici u smoothije upravo su bogatiji za još jednu verziju. Smoothie od batata na prvu zvuči pomalo čudno, ali ova hranjiva bomba definitivno zaslužuje da je isprobaš.</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="smoothie.html">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/5.jpeg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header5">Rolice od patlidžana punjene mesom</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content5">
+                        <p class="accordion-content__p1">Ljubičasti car koji zasigurno favorit ljeta bez obzira na svoju gorčinu; razna jela od musaka, pohanih i punjenih patlidžana, namaza u kojima uživamo. U ovom receptu pripremamo ga rolanog.</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/6.jpeg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header6">Tart od batata</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content6">
+                        <p class="accordion-content__p1">Batat je pravo oduševljenje svim ljubiteljima slatkasto-orašastog okusa. Navikli smo ga pripremati kao prilog, ali odličnu ulogu ima i u pripremi jela gdje je glavni sastojak.🍠</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/7.jpeg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header7">Rolada od tikvica</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content7">
+                        <p class="accordion-content__p1">Hladna rolada prigodna za bilo koje doba dana.</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/8.jpeg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header8">Rižoto od cikle s feta sirom</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content8">
+                        <p class="accordion-content__p1">Cikla je uz svoja ljekovita svojstva i odličan sastojak u laganim jelima. Isprobaj našu verziju odličnog rižota od cikle.</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/9.jpeg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header9">Ajvar</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content9">
+                        <p class="accordion-content__p1">Ajvar je omiljena domaća poslastica za zimnicu od paprika i patlidžana. Može se jesti na žlicu, uz meso, na kruhu ili kako ga volite. Svatko ima svoj recept, a mi vam donosimo jedan s Grunteka.🌶️</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/10.jpeg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header10">Zeleni smoothie</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content10">
+                        <p class="accordion-content__p1">Ovaj zeleni smoothie donijet će osvježenje u vašu svakodnevicu, a vaše tijelo bit će vam zahvalno na dodatnoj energiji koju ćete unijeti. Savršen obrok nakon napornog treninga!🥬</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/11.jpeg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header11">Gazpacho od rajčice</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content11">
+                        <p class="accordion-content__p1">Recepti za jela od rajčice naši su omiljeni. Dodajte vašem danu malo boje i priuštite vašim nepcima punoću okusa.🥣</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/recepti/12.jpeg" alt="">
+                <div class="accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold" id="header12">Patlidžani punjeni crvenom lećom</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content12">
+                        <p class="accordion-content__p1">Ovo ukusno i zasitno jelo prepuno je biljnih proteina, vlakana i hranjivih tvari, a može se začiniti po želji. Samo napuni patlidžane mješavinom kuhane leće i povrća, peci dok ne omekšaju i uživaj!🍆</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex flex-row gap-4 items-center justify-center md:mt-10">
+            <div class="w-6 h-6 bg-primary flex items-center justify-center rounded-full">
+                <a href="#"><i class="fa-solid fa-angle-left text-white"></i></a>
+            </div>
+            <a href="#" class="font-bold text-2xl">1</a>
+            <a href="recepti-2.html" class="text-2xl">2</a>
+            <div class="w-6 h-6 bg-primary flex items-center justify-center rounded-full">
+                <a href="recepti-2.html"><i class="fa-solid fa-angle-right text-white"></i></a>
+            </div>
+        </div>
+
+        <div class="btn btn-6 mt-16">
+            <a href="pretplata.html">Tvoj vrt te čeka</a>
+        </div>
+    </main>
+
+
+    <footer class="px-4 mt-20 mb-5 text-primary text-lg font-semibold lg:flex lg:flex-wrap lg:gap-10 lg-1:container-all">
+        <div class="w-full h-1 bg-primary mb-10"></div>
+    
+        <div class="lg:flex lg:items-center lg:justify-between lg:w-full">
+            <img class="mb-4 lg:h-auto lg:w-44 lg:mb-auto" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+    
+            <nav class="flex flex-col gap-3 w-full leading-6 mb-8 md:grid md:grid-cols-2 md:gap-x-44 md:w-4/5 md:mx-auto  lg:w-3/5 lg:gap-x-4 lg:ml-8 lg:justify-items-center">
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="pretplata.html">Pretplati se</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="gruntologija.html">Gruntologija</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="recepti.html">Moja kuhinja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="kontakt.html">Priča o Grunteku</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="tvrtke.html">Za moderne tvrtke i sretne zaposlenike. Benefit koji se svima isplati.</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="pitanja.html">Česta pitanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Pravila privatnosti</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Opći uvjeti poslovanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="moj-vrt.html">Moj vrt</a>
+            </nav>
+    
+            <div class="flex flex-row justify-between border-3 border-primary rounded-full px-1 py-1 md:ml-auto md:w-1/2 lg:w-auto lg:mb-auto">
+                <input class="bg-transparent italic px-6" name="email" placeholder="E-mail za newsletter" type="text">
+                <div class="bg-primary flex justify-center items-center w-10 h-10 rounded-full">
+                    <i class="fa-solid fa-angle-right text-2xl text-white"></i>
+                </div>
+            </div>
+        </div>
+    
+        <div class="flex justify-between mt-10 lg:mt-0 lg:w-full lg:items-center">
+            <p id="copyright">© 2024 Gruntek.</p>
+            <div class="flex flex-row gap-4 text-xl">
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="hidden lg-2:fixed lg-2:top-36 lg-2:left-10 lg-2:flex lg-2:flex-col lg-2:gap-4 lg-2:items-center lg-2:justify-center-center lg-2:text-4xl lg-2:text-primary lg-2:transparent lg-2:w-20 lg-2:py-5 lg-2:rounded-full">
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><img src="./slike-gruntek/ikona-fixed.png" alt=""></a>
+    </div>
+
+    <div class="fixed bottom-0 w-full bg-tomatoes flex justify-center border-t-1 border-primary md:hidden">
+        <div class=" text-white flex flex-row gap-8 py-2 sm-2:w-96 sm-2:justify-between">
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-phone"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-envelope"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-arrow-up"></i></div>
+        </div>
+    </div>
+    
+
+    <script src="script-2.js"></script>
+</body>
+</html>

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Početna :: Moj Gruntek</title>
+
+    <script src="https://kit.fontawesome.com/eb55aa591b.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body class="body bg-tomatoes">
+    <header class="fixed z-20 w-full">
+        <div class="flex justify-between items-center transparent px-4 lg-1:px-7 py-6 relative lg-1:container-all z-20">
+                <a href="#">
+                    <img class="w-32 h-auto md:w-48" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+                </a>
+                <div class="flex flex-row gap-6 lg-1:items-center">
+                    <input type="checkbox" id="menu-toggle" class="peer hidden">
+                    <label for="menu-toggle" class="hamburger-icon">
+                        <i class="fa-sharp fa-solid fa-bars"></i>
+                    </label>
+                    <nav class="nav">
+                        <a class="nav-a nav-a__transition" href="pretplata.html">Pretplati se</a>
+                        <a class="nav-a nav-a__transition" href="gruntologija.html">Gruntologija</a>
+                        <a class="nav-a nav-a__transition" href="recepti.html">Moja kuhinja</a>
+                        <a class="nav-a nav-a__transition" href="kontakt.html">Naša priča</a>
+                        <a class="nav-a nav-a__dark" href="tvrtke.html">Za tvrtke</a>
+                        <a class="nav-a nav-a__light" href="moj-vrt.html">Moj vrt</a>
+                    </nav>
+            
+                    <a href="#">
+                        <img class="cart" src="./slike-gruntek/shopping_cart.svg" alt="">
+                    </a>
+                </div>
+        </div>
+    </header>
+
+    
+    <div class="lg-1:relative lg-1:container-all">
+        <div class="absolute z-10 top-56 right-0 mx-4 md:top-80 lg-1:mx-0">
+            <div class="text-primary transparent rounded-bl-3xl rounded-t-3xl p-4 md:px-7 md:py-8">
+                <h1 class="uppercase text-xl font-semibold mb-4 md:text-3xl">Gruntek u Varaždinu</h1>
+                <p class="md:text-lg">Službeno je - Gruntek stiže u Varaždin!</p>
+            </div>
+        </div>
+    </div>
+   
+
+    <div id="carousel" class="relative w-full max-w-2000 mx-auto">
+        <div class="relative z-0 overflow-hidden h-96 rounded-bl-large md:h-650">
+            <div class="carousel-slides absolute inset-0 flex transition-transform duration-500">
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/glavna/carousel-1.jpg" class="w-full h-full object-cover" alt="Slide 1">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/glavna/carousel-2.jpg" class="w-full h-full object-cover" alt="Slide 2">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/glavna/carousel-3.jpg" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2 gap-6">
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+        </div>
+    </div>
+    
+
+    <main class="mt-10 lg-1:container-all md:mt-0">
+        <div class="lg-1:flex lg-1:flex-row">
+            <div class="btn btn-1">
+                <a href="pretplata.html">Tvoj vrt te čeka</a>
+            </div>
+
+            <div class="flex justify-center md:justify-start lg-1:w-full">
+                <div class="mt-20 mx-4 relative w-full lg-1:mx-0">
+                    <img class="mx-auto h-96 rounded-tr-3xl rounded-tl-3xl rounded-bl-3xl w-full md:w-650 md:h-462 md:mx-0" src="./slike-gruntek/glavna/1.jpg" alt="">
+                    <p class="mx-auto text-4xl font-semibold px-5 py-14 text-white leading-10 absolute top-0 md:w-650 md:text-6xl md:leading-tight md:px-8">
+                        Pretplati se već danas, kako bi se tvoj vrt posadio na vrijeme - u proljeće ćeš uživati u svojim plodovima.
+                    </p>
+                </div>
+            </div>
+
+            <div class="w-full mx-auto text-primary px-4 mt-8 lg-1:w-8/12 lg-1:pt-14">
+                <div class="accordion-item accordion-item-1 mb-2">
+                    <div class="flex flex-row justify-between">
+                        <h2 class="accordion-header accordion-header-1" id="header1">Gruntek MINI pretplata</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content1">
+                        <p class="accordion-content__p">od 59,00 EUR/mj.</p>
+                        <div class="btn btn-2"><a href="pretplata.html">Saznaj više</a></div>
+                    </div>
+                </div>
+                <div class="accordion-item accordion-item-1 mb-2">
+                    <div class="flex flex-row justify-between">
+                        <h2 class="accordion-header accordion-header-1" id="header2">Gruntek MAXI pretplata</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content2">
+                        <p class="accordion-content__p">od 69,00 EUR/mj.</p>
+                        <div class="btn btn-2"><a href="pretplata.html">Saznaj više</a></div>
+                    </div>
+                </div>
+                <div class="accordion-item accordion-item-1 mb-2">
+                    <div class="flex flex-row justify-between">
+                        <h2 class="accordion-header accordion-header-1" id="header3">Gruntek PREMIUM pretplata</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content3">
+                        <p class="accordion-content__p">od 79,00 EUR/mj.</p>
+                        <div class="btn btn-2"><a href="pretplata.html">Saznaj više</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-primary px-4 mt-14 text-2xl mb-32 lg-1:px-0">
+            <p class="mb-4">
+                Gruntek je novi, bolji način za nabavu svježeg povrća:
+            </p>
+
+            <ul class="mb-4">
+                <li class="flex flex-row gap-3">
+                    <i class="fa-solid fa-caret-right text-xs pt-2"></i>
+                    <p>Pretplatiš se na tjednu dostavu povrća, direktno iz Gruntek vrta.</p>
+                </li>
+                <li class="flex flex-row gap-3">
+                    <i class="fa-solid fa-caret-right text-xs pt-2"></i>
+                    <p>Dolazi ti mix najsvježijeg, lokalnog, sezonskog, eko povrća.</p>
+                </li>
+                <li class="flex flex-row gap-3">
+                    <i class="fa-solid fa-caret-right text-xs pt-2"></i>
+                    <p>Bez posrednika, bez skladištenja, u manje od 24 sata od polja do stola.</p>
+                </li>
+                <li class="flex flex-row gap-3">
+                    <i class="fa-solid fa-caret-right text-xs pt-2"></i>
+                    <p>Bez plastične ambalaže, u povratnoj drvenoj košarici.</p>
+                </li>
+                <li class="flex flex-row gap-3">
+                    <i class="fa-solid fa-caret-right text-xs pt-2"></i>
+                    <p>Ako ti ikad bude višak, samo preusmjeriš u dječje domove ili pučke kuhinje.</p>
+                </li>
+            </ul>
+
+            <p class="font-bold">
+                Jedeš bolje, ne koristiš plastiku, ne bacaš hranu, a košta te manje. To je Gruntek.
+            </p>
+
+        </div>
+
+        <div class="px-4 mb-12 flex flex-col justify-center items-center text-primary text-xl font-bold sm-2:grid sm-2:grid-cols-2 sm-2:gap-4 md:grid-cols-3 sm-2:w-full lg-1:grid-cols-4 lg-1:px-0">
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/glavna/2.png" alt="Najava košarica">
+                <div class="accordion-item w-324 sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header lg-1:text-2xl" id="header4">Najava košarica</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content4">
+                        <p class="accordion-content__p1">U našim najavama pogledaj ekološki raj koji te čeka u tvojoj tjednoj košarici!</p>
+                        <div class="btn btn-3 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/glavna/3.png" alt="Gruntek u Varaždinu">
+                <div class="accordion-item w-324 sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header lg-1:text-2xl" id="header5">Gruntek u Varaždinu!</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content5">
+                        <p class="accordion-content__p1">Veliko nam je zadovoljstvo najaviti da Gruntek službeno stiže u Varaždin</p>
+                        <div class="btn btn-3 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/glavna/4.png" alt="Obavijest">
+                <div class="accordion-item w-324 sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header lg-1:text-2xl" id="header6">Obavijest o novim cijenama!</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content6">
+                        <p class="accordion-content__p1">Od 01.03.2024., Gruntek uvodi nove cijene za svoje usluge. Dok će postojeći korisnici zadržati trenutnu tarifu, nove pretplate bit će podložne novim cijenama. Otkrijte detalje o ovim promjenama i kako Gruntek nastoji osigurati održivost i bolju vrijednost za sve svoje korisnike.</p>
+                        <div class="btn btn-3 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/glavna/5.png" alt="Božićna akcija">
+                <div class="accordion-item w-324 sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header lg-1:text-2xl" id="header7">BOŽIĆNA AKCIJA!</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content7">
+                        <p class="accordion-content__p1">Ne moraš čekati 1.1. za donošenje dramatičnih zdravih novogodišnjih odluka - pretplati se na Gruntek i odaberi zdravlje na tanjuru za sebe i svoje bližnje.</p>
+                        <div class="btn btn-3 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/glavna/6.png" alt="Gruntek akcija">
+                <div class="accordion-item w-324 sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header lg-1:text-2xl" id="header8">GRUNTEK AKCIJA!</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content8">
+                        <p class="accordion-content__p1">Započnite svoju Gruntek avanturu unaprijed i uštedite! Prijavite se sada do 11.12. i osvojite 50% popusta na prva tri mjeseca pretplate! Ne čekajte – zasadite sjeme za zdravu budućnost!</p>
+                        <div class="btn btn-3 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/glavna/7.jpg" alt="Najava košarica">
+                <div class="accordion-item w-324 sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header lg-1:text-2xl" id="header9">Najava košarica (2023)</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content9">
+                        <p class="accordion-content__p1">U našim najavama pogledaj kakvo sve zeleno i sočno povrće te čeka u tvojoj tjednoj košarici!</p>
+                        <div class="btn btn-3 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/glavna/8.jpg" alt="Dostava košarica">
+                <div class="accordion-item w-324 sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header lg-1:text-2xl" id="header10">Kako funkcionira dostava košarica.</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content10">
+                        <p class="accordion-content__p1">Saznaj kako funkcionira dostava košarice na Grunteku!</p>
+                        <div class="btn btn-3 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/glavna/9.jpg" alt="Analiza sezone">
+                <div class="accordion-item w-324 sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header lg-1:text-2xl" id="header11">Analiza sezone: Gruntek je duplo jeftiniji od maloprodaje, a naši korisnici štede više od 2700 kn!</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content11">
+                        <p class="accordion-content__p1">Priveli smo kraju još jednu sezonu berbe ekološkog povrća na Grunteku i podvukli crtu na dosadašnje 22 isporuke.</p>
+                        <div class="btn btn-3 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-primary mb-16">
+            <h1 class="text-3xl font-bold text-center mb-14 lg-1:text-4xl">
+                Od vrta do stola
+            </h1>
+            <div class="flex flex-col gap-8 justify-center items-center md:flex-row md:items-end md:gap-20 md-2:gap-32 lg-1:gap-40">
+                <div class="flex items-center flex-col gap-2">
+                    <img class="h-auto w-20 md-2:w-28 lg-1:w-36" src="./slike-gruntek/glavna/ikona-1.png" alt="">
+                    <h6 class="text-lg font-bold md:hidden">Obrada tla</h6>
+                </div>
+                <div class="flex items-center flex-col gap-2">
+                    <img class="h-auto w-20 md-2:w-28 lg-1:w-36" src="./slike-gruntek/glavna/ikona-2.png" alt="">
+                    <h6 class="text-lg font-bold md:hidden">Briga o vrtu</h6>
+                </div>
+                <div class="flex items-center flex-col gap-2">
+                    <img class="h-auto w-20 md-2:w-28 lg-1:w-36" src="./slike-gruntek/glavna/ikona-3.png" alt="">
+                    <h6 class="text-lg font-bold md:hidden">Berba & pakiranje</h6>
+                </div>
+                <div class="flex items-center flex-col gap-2">
+                    <img class="h-auto w-20 md-2:w-28 lg-1:w-36" src="./slike-gruntek/glavna/ikona-4.png" alt="">
+                    <h6 class="text-lg font-bold md:hidden">Dostava na tvoj prag</h6>
+                </div>
+            </div>
+            <div class="hidden md:flex md:flex-row md:my-8 md:items-center md:justify-center lg-1:gap-2">
+                <div class="crta-1"></div>
+                <div class="krug"></div>
+                <div class="crta"></div>
+                <div class="krug"></div>
+                <div class="crta"></div>
+                <div class="krug"></div>
+                <div class="crta"></div>
+                <div class="krug"></div>
+                <div class="crta-1"></div>
+            </div>
+            <div class="hidden md:mx-auto md:w-750 md:flex md:flex-row md:items-center md:justify-between md:text-sm md:font-bold md-2:w-950 md-2:text-lg lg-1:text-2xl lg-1:w-full">
+                <h6 class="md:ml-28 md-2:ml-20 lg-1:ml-12">Obrada tla</h6>
+                <h6 class="md:ml-8 md-2:ml-16 lg-1:ml-24">Briga o vrtu</h6>
+                <h6 class="md-2:ml-8 lg-1:ml-14">Berba & pakiranje</h6>
+                <h6 class="md:mr-16 md-2:mr-8 lg-1:mr-0">Dostava na tvoj prag</h6>
+            </div>
+        </div>
+    </main>
+    <aside class="recenzije-bg py-20">
+        <div class="relative px-4 mx-auto lg-1:container-all">
+                <div id="carousel2" class="overflow-hidden bg-carousel relative w-full h-96 rounded-2xl flex justify-center items-center">
+                    <div class="carousel-inner2 flex transition-transform duration-500">
+                        <div class="carousel-item2 w-full flex-shrink-0 px-16">
+                            <div class="flex flex-col items-center sm-2:pl-4 md:pl-0 md:mt-4 text-white md:flex-row md:gap-4 lg-1:gap-6 lg-1:mt-4 lg-1:ml-680">
+                                <img src="./slike-gruntek/ikona-recenzija.png" alt="Slide 1" class="w-12 h-12 rounded-full mb-3 md:w-16 md:h-16 lg-1:w-40 lg-1:h-40">
+                                <div class="w-3/5 text-sm sm-2:w-11/12 md:w-5/6 lg-1:w-750">
+                                    <p class="italic md:text-lg lg-1:text-2xl">"Tko god može, moja je iskrena preporuka, ne čekajte baš svaki put košarice "na kućnoj adresi". Dođite na Gruntek, provedite tamo sat-dva ili čitav dan. Vjerujte, ljekovito je! I za tijelo i za glavu."</p>
+                                    <p class="mt-6 md:text-lg lg-1:text-2xl">- Darko Štefanec</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item2 w-full flex-shrink-0 px-16">
+                            <div class="flex flex-col items-center sm-2:pl-4 md:pl-0 md:mt-4 text-white md:flex-row md:gap-4 lg-1:gap-6 lg-1:mt-4">
+                                <img src="./slike-gruntek/ikona-recenzija.png" alt="Slide 2" class="w-12 h-12 rounded-full mb-3 md:w-16 md:h-16 lg-1:w-40 lg-1:h-40">
+                                <div class="w-3/5 text-sm sm-2:w-11/12 md:w-5/6 lg-1:w-750">
+                                    <p class="italic md:text-lg lg-1:text-2xl">"Divno je jer paprika miriši kao paprika, paradajz kao paradajz, a začinsko bilje ima neopisivu aromu. I sada, kad je ručak gotov moja kuhinja miriši na djetinjstvo."</p>
+                                    <p class="mt-6 md:text-lg lg-1:text-2xl">- Blanša Borda</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="absolute  top-1/2 transform -translate-y-1/2 w-11/12 flex justify-between px-4">
+                    <button id="prev2" class="bg-primary text-white w-10 p-2 rounded-full focus:outline-none">&#10094;</button>
+                    <button id="next2" class="bg-primary text-white w-10 p-2 rounded-full focus:outline-none">&#10095;</button>
+                </div>
+        </div>
+    </aside>
+
+
+    <footer class="px-4 mt-20 mb-5 text-primary text-lg font-semibold lg:flex lg:flex-wrap lg:gap-10 lg-1:container-all">
+        <div class="w-full h-1 bg-primary mb-10"></div>
+    
+        <div class="lg:flex lg:items-center lg:justify-between lg:w-full">
+            <img class="mb-4 lg:h-auto lg:w-44 lg:mb-auto" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+    
+            <nav class="flex flex-col gap-3 w-full leading-6 mb-8 md:grid md:grid-cols-2 md:gap-x-44 md:w-4/5 md:mx-auto  lg:w-3/5 lg:gap-x-4 lg:ml-8 lg:justify-items-center">
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="pretplata.html">Pretplati se</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="gruntologija.html">Gruntologija</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="recepti.html">Moja kuhinja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="kontakt.html">Priča o Grunteku</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="tvrtke.html">Za moderne tvrtke i sretne zaposlenike. Benefit koji se svima isplati.</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="pitanja.html">Česta pitanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Pravila privatnosti</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Opći uvjeti poslovanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="moj-vrt.html">Moj vrt</a>
+            </nav>
+    
+            <div class="flex flex-row justify-between border-3 border-primary rounded-full px-1 py-1 md:ml-auto md:w-1/2 lg:w-auto lg:mb-auto">
+                <input class="bg-transparent italic px-6" name="email" placeholder="E-mail za newsletter" type="text">
+                <div class="bg-primary flex justify-center items-center w-10 h-10 rounded-full">
+                    <i class="fa-solid fa-angle-right text-2xl text-white"></i>
+                </div>
+            </div>
+        </div>
+    
+        <div class="flex justify-between mt-10 lg:mt-0 lg:w-full lg:items-center">
+            <p id="copyright">© 2024 Gruntek.</p>
+            <div class="flex flex-row gap-4 text-xl">
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="hidden lg-2:fixed lg-2:top-36 lg-2:left-10 lg-2:flex lg-2:flex-col lg-2:gap-4 lg-2:items-center lg-2:justify-center-center lg-2:text-4xl lg-2:text-primary lg-2:transparent lg-2:w-20 lg-2:py-5 lg-2:rounded-full">
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><img src="./slike-gruntek/ikona-fixed.png" alt=""></a>
+    </div>
+
+    <div class="fixed bottom-0 w-full bg-tomatoes flex justify-center border-t-1 border-primary md:hidden">
+        <div class=" text-white flex flex-row gap-8 py-2 sm-2:w-96 sm-2:justify-between">
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-phone"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-envelope"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-arrow-up"></i></div>
+        </div>
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

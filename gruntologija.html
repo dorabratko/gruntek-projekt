@@ -1,0 +1,2128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gruntologija :: Moj Gruntek</title>
+
+    <script src="https://kit.fontawesome.com/eb55aa591b.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body class="body bg-tomatoes">
+    <header class="fixed z-20 w-full">
+        <div class="flex justify-between items-center transparent px-4 lg-1:px-7 py-6 relative lg-1:container-all z-20">
+                <a href="glavna.html">
+                    <img class="w-32 h-auto md:w-48" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+                </a>
+                <div class="flex flex-row gap-6 lg-1:items-center">
+                    <input type="checkbox" id="menu-toggle" class="peer hidden">
+                    <label for="menu-toggle" class="hamburger-icon">
+                        <i class="fa-sharp fa-solid fa-bars"></i>
+                    </label>
+                    <nav class="nav">
+                        <a class="nav-a nav-a__transition" href="pretplata.html">Pretplati se</a>
+                        <a class="nav-a nav-a__transition" href="gruntologija.html">Gruntologija</a>
+                        <a class="nav-a nav-a__transition" href="recepti.html">Moja kuhinja</a>
+                        <a class="nav-a nav-a__transition" href="kontakt.html">Naša priča</a>
+                        <a class="nav-a nav-a__dark" href="tvrtke.html">Za tvrtke</a>
+                        <a class="nav-a nav-a__light" href="moj-vrt.html">Moj vrt</a>
+                    </nav>
+            
+                    <a href="#">
+                        <img class="cart" src="./slike-gruntek/shopping_cart.svg" alt="">
+                    </a>
+                </div>
+        </div>
+    </header>
+
+    
+    <div class="lg-1:relative lg-1:container-all">
+        <div class="absolute z-10 top-40 right-0 mx-4 md:top-80 lg-1:mx-0">
+            <div class="text-primary transparent max-w-450 rounded-bl-3xl rounded-t-3xl p-4 md:px-7 md:py-8">
+                <h1 class="uppercase text-xl font-semibold mb-4 md:text-3xl">Gruntek vrtovi</h1>
+                <p class="md:text-lg">Konzumiraš svježe, nešpricano povrće, a trošiš upola manje nego u maloprodaji.</p>
+            </div>
+        </div>
+    </div>
+   
+
+    <div id="carousel" class="relative w-full max-w-2000 mx-auto">
+        <div class="relative z-0 overflow-hidden h-96 rounded-bl-large md:h-650">
+            <div class="carousel-slides absolute inset-0 flex transition-transform duration-500">
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/gruntologija/carousel-1.jpeg" class="w-full h-full object-cover" alt="Slide 1">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/gruntologija/carousel-2.png" class="w-full h-full object-cover" alt="Slide 2">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/gruntologija/carousel-3.png" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/gruntologija/carousel-4.png" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/gruntologija/carousel-5.png" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/gruntologija/carousel-6.png" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/gruntologija/carousel-7.png" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/gruntologija/carousel-8.png" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+            
+            </div>
+        </div>
+        <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2 gap-6">
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+        </div>
+    </div>
+    
+
+    <main class="my-20 px-4 lg-1:container-all">
+        <div class="text-primary">
+            <h1 class="text-4xl font-bold text-center md:text-6xl"> Gruntologija</h1>
+            <h2 class="text-3xl font-bold text-center py-10">Zašto je Gruntek bolje rješenje?</h2>
+    
+            <h3 class="text-xl font-bold pb-4 md:text-2xl">ZDRAVIJE ZA LJUDE I OKOLIŠ</h3>
+            <p class="text-xl md:text-2xl">
+                Danas se hrana proizvodi uz intenzivnu primjenu toksičnih sredstava, što šteti i ljudima i okolišu.
+            </p> 
+            <p class="text-xl font-bold pt-4 pb-10 md:text-2xl">
+                Gruntek povrće je 100% ekološko, bez primjene kemijskih sredstava za prihranu i zaštitu.
+            </p>
+    
+            <h3 class="text-xl font-bold pb-4 md:text-2xl">NEMA BACANJE HRANE</h3>
+            <p class="text-xl md:text-2xl">
+                U proizvodnji i distribuciji hrane, danas se baca 31% proizvedene hrane ili na svjetskoj razini 1,3 milijarde tona. Oko 17% u procesu proizvodnje i transporta, a 14% s maloprodajnih polica.
+            </p>
+            <p class="text-xl font-bold pt-4 pb-10 md:text-2xl">
+                Gruntek povrće, koje je višak, se kroz aplikaciju preusmjerava potrebitima - dječjim domovima i pučkim kuhinjama. U 2023. sa Grunteka će se preusmjeriti i iskoristiti više od 20 tona svježe hrane koje bi se inače bacila.
+            </p>
+    
+    
+            <h3 class="text-xl font-bold pb-4 md:text-2xl">NEMA PLASTIKE</h3>
+            <p class="text-xl md:text-2xl">
+                Plastična ambalaža čini 40% ukupnog plastičnog otpada na planeti, a samo neznatan dio se uspije reciklirati. Ta plastika postaje jedan od najvećih problema globalne ekologije i jedino pravo rješenje je izbjegavanje korištenja plastike. 
+            </p>
+            <p class="text-xl font-bold pt-4 pb-10 md:text-2xl">
+                Povrće s Grunteka se transportira direktno s polja do vašeg stola, u manje od 24 sata od branja, nakon kratkog boravka u hladnjači. Zbog toga ne treba ambalažu, konzervanse niti skladištenje. U 2023. Gruntek će dostaviti preko 200 tona svježeg povrća - da je ista količina kupljena u maloprodaji, stvorila bi 2,8 tona plastičnog otpada od kutija i vrećica.
+            </p>
+    
+            <h3 class="text-xl font-bold pb-4 md:text-2xl">ZAŠTO PRETPLATA?</h3>
+            <p class="text-xl md:text-2xl">
+                Zašto se plaća pretplata svih 12 mjeseci u godini, a povrće stiže samo od travnja do studenog? 
+    
+            </p>
+            <p class="text-xl font-bold py-4 md:text-2xl">
+                Povrće s Grunteka ne nabavlja se na veleprodajnim tržnicama i hladnjačama po aktualnim tržišnim cijenama - te cijene variraju i generalno stalno rastu. Pretplatom je osigurano da proizvođač zna tko su mu kupci i koliko ih ima, da se za njih osigura najsvježije ubrano povrće, isti dan kad se dostavlja. A pošto se trošak kupcu ne mijenja po najmanje 12 mjeseci, kupac ne plaća više, bez obzira na stanje na tržištu.   
+            </p>
+            <p class="text-xl font-bold pb-10 md:text-2xl">
+                Tijekom zimskih mjeseci, dok naš staklenik počiva, naše su misli već usmjerene prema proljeću i novom ciklusu sadnje. Ovo razdoblje mirovanja ključno je za planiranje, pripremu tla i osmišljavanje novih, inovativnih načina kako unaprijediti našu poljoprivrednu praksu, uvijek s naglaskom na ekološku održivost.
+            </p>
+    
+     
+    
+            <h3 class="text-xl font-bold pb-4 md:text-2xl">POTIČE PROIZVOĐAČE HRANE</h3>
+            <p class="text-xl md:text-2xl">
+                Svake godine sve je manje proizvođača hrane, jer je poljoprivreda danas često neisplativa. Poljoprivrednici dobivaju niske otkupne cijene od veletrgovaca/posrednika, marže su im male jer je ogroman uvoz, a naplata se vrši mjesecima nakon što ulaganja počnu. 
+    
+            </p>
+            <p class="text-xl font-bold pt-4 pb-16 md:text-2xl">
+                Gruntek omogućava da proizvođač zna godinu unaprijed po kojoj cijeni prodaje, ima garantiranu prodaju i zadržava veći dio krajnje cijene. Manje rizika, manje neizvjesnosti, veća zarada.
+            </p>
+    
+            <div>
+                <p class="text-xl italic font-bold pt-3 pb-4 md:text-2xl">Sa Gruntekom i kupac i poljoprivrednik dobiju više,</p>
+                <p class="text-xl italic font-bold md:text-2xl">a naš zeleni planet lakše diše. </p>
+            </div>
+        </div>
+
+        <div class="mt-40 text-primary grid grid-cols-1 gap-10 sm-2:grid-cols-2 sm-2:gap-x-4 md:grid-cols-3 lg-1:grid-cols-4">
+            <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                <img class="rounded-bl-3xl rounded-t-3xl mb-4 w-full" src="./slike-gruntek/gruntologija/1.jpg" alt="">
+                <div class="accordion-item w-auto sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header1">Povrtni kalendar</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content1">
+                        <p class="accordion-content__p1">Želite znati što očekivati u Gruntek košarici povrća? Na pravom ste mjestu jer u ovom kalendaru donosimo informacije o ubiranju najsočnijih plodova!</p>
+                        <div class="btn btn-5 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                <img class="rounded-bl-3xl rounded-t-3xl mx-auto mb-4 w-full sm-2:max-h-325" src="./slike-gruntek/gruntologija/2.png" alt="">
+                <div class="accordion-item w-auto sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header2">Povrtni povratak u školske klupe!</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content2">
+                        <p class="accordion-content__p1">Početak nove školske godine idealno je vrijeme za planiranje vaših i djetetovih zdravijih životnih navika. U nastavku donosimo nekoliko savjeta koji vam u tome mogu pomoći.</p>
+                        <div class="btn btn-5 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                <img class="rounded-bl-3xl rounded-t-3xl mx-auto mb-4 w-full" src="./slike-gruntek/gruntologija/3.png" alt="">
+                <div class="accordion-item w-auto sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header3">Plant-based prehrana</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content3">
+                        <p class="accordion-content__p1">Sve veći broj ljudi prelazi na biljnu prehranu upravo iz razloga vezanih uz poboljšanje zdravlja, ali i etičkih razmatranja klimatskih promjena te dobrobiti životinja.</p>
+                        <div class="btn btn-5 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                <img class="rounded-bl-3xl rounded-t-3xl mx-auto mb-4 w-full" src="./slike-gruntek/gruntologija/4.png" alt="">
+                <div class="accordion-item w-auto sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header4">Ekološki uzgoj paprike</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content4">
+                        <p class="accordion-content__p1">Ljudi se sve više okreću zdravim navikama, prehrani te eko uzgoju koji ne uključuje korištenje pesticida i mineralnih gnojiva. Paprika koja je uzgojena u vanjskim uvjetima neusporediva je kvalitetom iz plastenika ili hidproponskog uzgoja. Dolaze u raznim oblicima, bojama i okusima – od slatkog do iz</p>
+                        <div class="btn btn-5 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                <img class="rounded-bl-3xl rounded-t-3xl mx-auto mb-4 w-full" src="./slike-gruntek/gruntologija/5.png" alt="">
+                <div class="accordion-item w-auto sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header5">Ekološki uzgoj batata</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content5">
+                        <p class="accordion-content__p1">Batat je osnovna namirnica u mnogim dijelovima svijeta, u posljednje vrijeme i u Lijepoj našoj. Odličan su izvor vlakana, kalija, vitamina i drugih bitnih nutrijenata. Još mu je naziv „slatki krumpir“ zbog teksture i izgleda, međutim nisu u srodstvu.</p>
+                        <div class="btn btn-5 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-primary mt-20">
+            <h2 class="text-center text-3xl font-bold">Povrće i kalendar berbe</h2>
+
+            <div class="mt-10 text-primary grid grid-cols-1 gap-10 sm-2:grid-cols-2 sm-2:gap-x-4 md:grid-cols-3 lg-1:grid-cols-4">
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-1.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header6">Salata</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content6">
+                            <p class="accordion-content__p2 mt-4">Presadnice puterice, kristalke i hrastovog lista sadimo krajem ožujka. Najbolju salatu ćeš moći ubrati u svibnju kada će biti idealnih 20 °.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 3, 6 - 7,2 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 5</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-2.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header7">Patlidžan</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content7">
+                            <p class="accordion-content__p2 mt-4">Patlidžan sadimo nakon zadnjeg mraza, a berba traje od kolovoza do rujna. Čim plodovi postignu potrebnu veličinu i čvrstoću javit ćemo ti da je urod spreman za berbu i preuzimanje.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 24 - 60 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-3.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header8">Batat</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content8">
+                            <p class="accordion-content__p2 mt-4">Presadnice batata sadimo u već u svibnju, a urod vadimo u listopadu. Savjetujemo da berbu batata naručiš prije prvih mrazeva.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 24 - 48 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-4.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header9">Cikla</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content9">
+                            <p class="accordion-content__p2 mt-4">Ciklu sadimo od početka travnja pa do sredine svibnja, a berba se odvija u kolovozu i rujnu. Savjetujemo da berbu mlade cikle s ukusnim korijenom naručiš 75 do 90 dana od nicanja.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 2,25-11,25 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 2</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-5.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header10">Blitva</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content10">
+                            <p class="accordion-content__p2 mt-4">Blitvu sijemo od travnja, a berba traje od svibnja do rujna. Mlade listove beremo svaki tjedan te nas ova zdrava i otporna biljka nagrađuje tokom cijelog ljeta.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 6-18 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-6.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header11">Špinat</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content11">
+                            <p class="accordion-content__p2 mt-4">Špinat sadimo u dva navrata, početkom ožujka i u travnju, a berbu možeš naručiti u trvnju, svibnju, rujnu i listopadu.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 13,5 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 2</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-7.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header12">Rajčica</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content12">
+                            <p class="accordion-content__p2 mt-4">Rajčicu sadimo u svibnju, a berba traje od početka kolovoza do kraja rujna. Zeleni se plodovi, ubrani prije mraza, mogu koristiti za kiseljenje.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 24 - 60 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-8.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header13">Rotkvica</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content13">
+                            <p class="accordion-content__p2 mt-4">Jedna od ranih povrtnih kultura, rotkvica sadimo početkom ožujka, a urod traje od svibnja do lipnja. Čim plodovi dosegnu dužinu od 10-ak centimetara javit ćemo ti da je urod spreman za berbu i preuzimanje.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 0, 03 - 0,05 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-9.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header14">Poriluk</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content14">
+                            <p class="accordion-content__p2 mt-4">Poriluk je zimska kultura koju sadimo u kolovozu, a najbolji urod je krajem listopada i tijekom studenog. Kad dosegne visinu od 15 cm javit ćemo ti da je spreman za berbu i preuzimanje.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 0,1 - 0,30 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-10.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header15">Paprika</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content15">
+                            <p class="accordion-content__p2 mt-4">Papriku sadimo tokom svibnja, dok berba počinje u drugoj polovici srpnja i traje do jeseni. Plodove ćemo brati svaki tjedan, do ranih jesenskih mrazeva.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 16 - 32 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-11.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header16">Mrkva</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content16">
+                            <p class="accordion-content__p2 mt-4">Mrkvu sadimo od travnja do kraja svibnja, a berba traje od srpnja do listopada. Prvu mrkvu možeš očekivati sredinom srpnja!</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 0,05 - 0,25</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-12.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header17">Mladi luk</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content17">
+                            <p class="accordion-content__p2 mt-4">Mladi luk pažljivo sadimo početkom travnja. Listovi će se brzo formirati pa ćeš po svoj urod moći doći već u svibnju.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 4,5 - 6 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 3</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-13.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header18">Grah</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content18">
+                            <p class="accordion-content__p2 mt-4">Sjetvu graha obavljamo u periodu od svibnja do srpnja, a berbu možeš naručiti od srpnja do rujna. Stupanj zrelosti određujemo prema razvijenosti zrna unutar mahune.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 0,5 - 1 kg/grm</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 2</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-14.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header19">Luk</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content19">
+                            <p class="accordion-content__p2 mt-4">Crveni luk sadimo u travnju kako bi tijekom rujna tvoj urod bio spreman za berbu.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 2,25 kg - 4,5 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-15.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header20">Lubenica</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content20">
+                            <p class="accordion-content__p2 mt-4">Ovu slatku povrtnu kulturu sadimo u svibnju, a urod traje od kolovoza do rujna. Svoju prvu lubenicu možeš očekivati početkom kolovoza.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 5 - 10 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 2</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-16.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header21">kupus</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content21">
+                            <p class="accordion-content__p2 mt-4">Zbog sličnih uzgojnih karakteristika kupus, kelj, korabu i zelje sadimo zajedno, od travnja do srpnja. Berbu možeš naručiti sve do listopada, a mladi kupus možeš imati već u svibnju i lipnju!</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 16 - 48 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 3</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-17.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header22">Krastavac</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content22">
+                            <p class="accordion-content__p2 mt-4">Krastavce sadimo krajem ožujka, a berba se odvija od svinja do kolovoza. Čim poprime dobru boju, veličinu i oblik javit ćemo ti da je urod spreman za berbu i preuzimanje.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 18 - 45 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-18.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header23">Korabica</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content23">
+                            <p class="accordion-content__p2 mt-4">Korabicu, kao i ostale kupusnjače, zbog sličnih uzgojnih karakteristika sadimo zajedno, od travnja do rujna. Berbu možeš naručiti sve do studenog, a prvu korabicu možeš očekivati već u svibnju.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 0,1 kg - 0,3 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 4</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-19.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header24">Glavati kelj</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content24">
+                            <p class="accordion-content__p2 mt-4">Kelj, kao i ostale kupusnjače, zbog sličnih uzgojnih karakteristika sadimo zajedno, od travnja do srpnja. Berbu možeš naručiti sve do listopada, a prvi kelj možeš očekivati već u lipnju.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 1 - 3 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 3</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-20.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header25">Dinja</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content25">
+                            <p class="accordion-content__p2 mt-4">Naše slatko povrće sadimo u svibnju, a urod traje u srpnju i kolovozu. Kad plod dosegne veličinu 30 cm, spreman je za berbu.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 3 - 5 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 2</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-21.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header26">Celer</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content26">
+                            <p class="accordion-content__p2 mt-4">Celer (korijen, rebraš, list) sadimo između ožujka i svibnja, a urod traje od svibnja do studenog. S nama je cijelu sezonu. Jedna vrsta celera ti sigurno dolazi u eko košarici - uvijek.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 0,1primary</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-22.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header27">Butternut hokaido tikve</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content27">
+                            <p class="accordion-content__p2 mt-4">Tikve su rano- jesenske kulture koje sadimo u svibnju, a urod traje od rujna do listopada. Čim plodovi dosegnu dužinu od 70-ak centimetara javit ćemo ti da je urod spreman za berbu i preuzimanje.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 5 - 12 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-23.png" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header28">Tikvica</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content28">
+                            <p class="accordion-content__p2 mt-4">Tikvice sadimo početkom svibnja, a urod traje od srpnja do kraja rujna. Čim plodovi dosegnu dužinu od 10-ak centimetara javit ćemo ti da je urod spreman za berbu i preuzimanje.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 18 - 36 kg</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 2</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-24.jpg" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header29">Cherry rajčica</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content29">
+                            <p class="accordion-content__p2 mt-4">Cherry rajčicu sadimo u svibnju, a berba traje od početka kolovoza do kraja rujna.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 6 - 8</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-25.jpg" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header30">Kukuruz šećerac</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content30">
+                            <p class="accordion-content__p2 mt-4">Kukuruz šećerac je rano - jesenska kultura koju sadimo u travnju, a urod traje do studenoga. Kukuruz šećerac se bere kada je u fazi mliječne zrelosti. Najbolje je berbu obaviti u ranim jutarnjim satima, a kada stigne do Vas najbolje ga je skladišitit u hladnoj vodi kako bi se spriječilo isušivanje.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 4 - 10</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-auto w-full flex flex-col justify-center items-center mx-auto sm-2:w-auto">
+                    <div class="bg-white rounded-bl-3xl rounded-t-3xl mb-4">
+                        <img src="./slike-gruntek/gruntologija/i-26.jpg" alt="">
+                    </div>
+                    <div class="accordion-item w-auto sm-2:w-auto">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="accordion-header accordion-header-2 lg-1:text-2xl" id="header31">Crna repa</h2>
+                            <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="content31">
+                            <p class="accordion-content__p2 mt-4">Crnu repu sadimo u srpnju jer minimalna temperatura za sadnju mora biti 12°C. Prve plodove beremo 60 dana nakon sadnje. Crnu repu dobit ćete taman pred zimu u vrijeme kada ima najviše bakterija i virusa, a crna repa će Vam pomoći u suzbijanju istih.</p>
+                            <p class="accordion-content__p2 font-bold">Očekivani prinos po gredici: 5 - 12</p>
+                            <p class="accordion-content__p2 font-bold">Sadnji po sezoni: 1</p>
+                            <p class="accordion-content__p2 font-bold py-4">Berba po mjesecima</p>
+                            <div>
+                                <div class="flex flex-wrap justify-center items-center gap-1">
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>I.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>II.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>III.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IV.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>V.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VI.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>VIII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>IX.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>X.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XI.</p>
+                                        <div class="bg-primary w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center">
+                                        <p>XII.</p>
+                                        <div class="bg-icon-month w-6 h-6 rounded-full flex justify-center items-center"><img src="./slike-gruntek/gruntologija/month.png" alt=""></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="btn btn-6 mt-24">
+            <a href="pretplata.html">Tvoj vrt te čeka</a>
+        </div>
+
+    </main>
+
+
+    <footer class="px-4 mt-20 mb-5 text-primary text-lg font-semibold lg:flex lg:flex-wrap lg:gap-10 lg-1:container-all">
+        <div class="w-full h-1 bg-primary mb-10"></div>
+    
+        <div class="lg:flex lg:items-center lg:justify-between lg:w-full">
+            <img class="mb-4 lg:h-auto lg:w-44 lg:mb-auto" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+    
+            <nav class="flex flex-col gap-3 w-full leading-6 mb-8 md:grid md:grid-cols-2 md:gap-x-44 md:w-4/5 md:mx-auto  lg:w-3/5 lg:gap-x-4 lg:ml-8 lg:justify-items-center">
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="pretplata.html">Pretplati se</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="gruntologija.html">Gruntologija</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="recepti.html">Moja kuhinja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="kontakt.html">Priča o Grunteku</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="tvrtke.html">Za moderne tvrtke i sretne zaposlenike. Benefit koji se svima isplati.</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="pitanja.html">Česta pitanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Pravila privatnosti</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Opći uvjeti poslovanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="moj-vrt.html">Moj vrt</a>
+            </nav>
+    
+            <div class="flex flex-row justify-between border-3 border-primary rounded-full px-1 py-1 md:ml-auto md:w-1/2 lg:w-auto lg:mb-auto">
+                <input class="bg-transparent italic px-6" name="email" placeholder="E-mail za newsletter" type="text">
+                <div class="bg-primary flex justify-center items-center w-10 h-10 rounded-full">
+                    <i class="fa-solid fa-angle-right text-2xl text-white"></i>
+                </div>
+            </div>
+        </div>
+    
+        <div class="flex justify-between mt-10 lg:mt-0 lg:w-full lg:items-center">
+            <p id="copyright">© 2024 Gruntek.</p>
+            <div class="flex flex-row gap-4 text-xl">
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="hidden lg-2:fixed lg-2:top-36 lg-2:left-10 lg-2:flex lg-2:flex-col lg-2:gap-4 lg-2:items-center lg-2:justify-center-center lg-2:text-4xl lg-2:text-primary lg-2:transparent lg-2:w-20 lg-2:py-5 lg-2:rounded-full">
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><img src="./slike-gruntek/ikona-fixed.png" alt=""></a>
+    </div>
+
+    <div class="fixed bottom-0 w-full bg-tomatoes flex justify-center border-t-1 border-primary md:hidden">
+        <div class=" text-white flex flex-row gap-8 py-2 sm-2:w-96 sm-2:justify-between">
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-phone"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-envelope"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-arrow-up"></i></div>
+        </div>
+    </div>
+    
+
+    <script src="script-2.js"></script>
+</body>
+</html>

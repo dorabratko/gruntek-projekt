@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priča o Grunteku :: Moj Gruntek</title>
+
+    <script src="https://kit.fontawesome.com/eb55aa591b.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body class="body bg-tomatoes">
+    <header class="fixed z-20 w-full">
+        <div class="flex justify-between items-center transparent px-4 lg-1:px-7 py-6 relative lg-1:container-all z-20">
+                <a href="glavna.html">
+                    <img class="w-32 h-auto md:w-48" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+                </a>
+                <div class="flex flex-row gap-6 lg-1:items-center">
+                    <input type="checkbox" id="menu-toggle" class="peer hidden">
+                    <label for="menu-toggle" class="hamburger-icon">
+                        <i class="fa-sharp fa-solid fa-bars"></i>
+                    </label>
+                    <nav class="nav">
+                        <a class="nav-a nav-a__transition" href="pretplata.html">Pretplati se</a>
+                        <a class="nav-a nav-a__transition" href="gruntologija.html">Gruntologija</a>
+                        <a class="nav-a nav-a__transition" href="recepti.html">Moja kuhinja</a>
+                        <a class="nav-a nav-a__transition" href="kontakt.html">Naša priča</a>
+                        <a class="nav-a nav-a__dark" href="tvrtke.html">Za tvrtke</a>
+                        <a class="nav-a nav-a__light" href="moj-vrt.html">Moj vrt</a>
+                    </nav>
+            
+                    <a href="#">
+                        <img class="cart" src="./slike-gruntek/shopping_cart.svg" alt="">
+                    </a>
+                </div>
+        </div>
+    </header>
+
+    
+    <div class="lg-1:relative lg-1:container-all">
+        <div class="absolute z-10 top-44 right-0 mx-4 md:top-80 lg-1:mx-0 max-w-500">
+            <div class="text-primary transparent rounded-bl-3xl rounded-t-3xl p-4 md:px-7 md:py-8">
+                <h1 class="uppercase text-xl font-semibold mb-4 md:text-3xl">Tvoja tjedna košarica puna vitamina.</h1>
+                <p class="md:text-lg">Biraj više od 30 povrtnih kultura, sve lokalno, sve domaće, sve eko.</p>
+            </div>
+        </div>
+    </div>
+   
+
+    <div id="carousel" class="relative w-full max-w-2000 mx-auto">
+        <div class="relative z-0 overflow-hidden h-96 rounded-bl-large md:h-650">
+            <div class="carousel-slides absolute inset-0 flex transition-transform duration-500">
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/kontakt/carousel-1.jpg" class="w-full h-full object-cover" alt="Slide 1">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/kontakt/carousel-2.jpg" class="w-full h-full object-cover" alt="Slide 2">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/kontakt/carousel-3.jpg" class="w-full h-full object-cover" alt="Slide 3">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/kontakt/carousel-4.jpg" class="w-full h-full object-cover" alt="Slide 4">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/kontakt/carousel-5.jpg" class="w-full h-full object-cover" alt="Slide 5">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/kontakt/carousel-6.jpg" class="w-full h-full object-cover" alt="Slide 6">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/kontakt/carousel-7.jpg" class="w-full h-full object-cover" alt="Slide 7">
+                </div>
+                <div class="w-full flex-shrink-0">
+                    <img src="./slike-gruntek/kontakt/carousel-8.png" class="w-full h-full object-cover" alt="Slide 8">
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2 gap-6">
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+            <button class="w-3 h-3 bg-gray-300 rounded-full"></button>
+        </div>
+    </div>
+    
+
+    <main class="mt-10 px-4 text-primary lg-1:container-all md:mt-20">
+        <h1 class="text-4xl font-bold text-center md:text-6xl">Priča o Grunteku</h1>
+
+        <div class="mt-20 md:flex md:flex-row md:gap-4">
+            <div class="md:w-5/12">
+                <p class="mb-4 md:text-lg">Gruntek sam prvotno osmislio kao rješenje za vlastitu obitelj; način kako doći do zdravog, svježeg povrća, povoljnije, ekološki, održivo, i bez bacanja hrane. Nisam više mogao gledati skupo povrće pakirano u hrpe plastike, uvezeno iz cijelog svijeta, to mi nije imalo smisla. A činjenica da ga moram tri puta prati da isperem otrove, ubila mi je apetit.</p>
+                <p class="mb-4 md:text-lg">Odlučio sam stvoriti digitalnu platformu koja će svim obiteljima omogućiti da dobivaju svježe, lokalno, organsko povrće, po povoljnijoj cijeni, bez plastične ambalaže. Tako je nastao Gruntek.</p>
+                <p>Tino Prosenik, osnivač </p>
+            </div>
+            <div class="w-full mx-auto mt-16 md:w-7/12 md:mt-0">
+                <video class="w-full h-auto" controls>
+                    <source src="./slike-gruntek/kontakt/video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+
+        <div class="mt-20 grid grid-cols-1 sm-2:grid-cols-2 sm-2:gap-6 md:grid-cols-3 sm-2:w-full  lg-1:grid-cols-4">
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/1.png">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header1">Gruntek Charity: 8 tona povrća za one kojima je najpotrebnije</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content1">
+                        <p class="accordion-content__p1">Gruntek daruje 8 tona povrća za one kojima je najpotrebnije— budi i ti dio promjene.</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/2.jpeg">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header2">Nema predaje u Čazmi: Gruntovčani otporni na olujne metke nastavljaju radom</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content2">
+                        <p class="accordion-content__p1">Nevrijeme i scene koje se ne pamte u Čazmi sustigle su i Gruntek, no vrijedni Gruntovčani se ne predaju i nastavljaju radom unatoč svim nedaćama koje su pogodile usjev.</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/3.jpg">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header3">Mate Rimac se pridružuje najvećem proizvođaču eko povrća - Grunteku</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content3">
+                        <p class="accordion-content__p1">Gruntekovim vrtovima pridružuje se Mate Rimac— pročitaj sve o našim planovima za budućnost.</p>
+                        <div class="btn btn-8 mx-auto">
+                            <a href="#">Saznajte više</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="text-2xl font-bold text-center mt-10 md:text-4xl md:mt-16">Nagrade i priznanja</h2>
+
+        <div class="mt-8 grid grid-cols-1 sm-2:grid-cols-2 sm-2:gap-6 md:mt-10 md:grid-cols-3 sm-2:w-full  lg-1:grid-cols-4">
+            <div><a href="https://www.foodtechstartupcompetition.com/" target="_blank"><img src="./slike-gruntek/kontakt/nagrada-1.png" alt=""></a></div>
+            <div><a href="https://greencajt.hr/green-prix/zelena-inovacija/" target="_blank"><img src="./slike-gruntek/kontakt/nagrada-2.png" alt=""></a></div>
+            <div><a href="#"><img src="./slike-gruntek/kontakt/nagrada-3.png" alt=""></a></div>
+        </div>
+
+        <h2 class="text-2xl font-bold text-center mt-10 md:text-4xl">Naš tim</h2>
+
+        <div class="mt-16 grid grid-cols-1 sm-2:grid-cols-2 sm-2:gap-6 md:grid-cols-3 sm-2:w-full  lg-1:grid-cols-4">
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/tim-1.png">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header4">Tino Prosenik</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content4">
+                        <p class="accordion-content__p1 font-bold">
+                            CEO
+                        </p>
+                        <p class="accordion-content__p1">
+                            Naš osnivač, diplomirani agronom, nije oduvijek sanjao o poljoprivredi. Naprotiv, nakon fakulteta osnovao je Yachtmaster Group, s kojom je osvajao nautičku industriju. S Gruntekom, vraća se u poljoprivredu, implementacijom digitalnih tehnologija tamo gdje god nedostaju.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/tim-2.png">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header5">Noëlle Maksan</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content5">
+                        <p class="accordion-content__p1 font-bold">
+                            Office manager
+                        </p>
+                        <p class="accordion-content__p1">
+                            Nasmijana od početka radnog dana, odgovorna za svaku šalu i osmijeh - to je naša voditeljica nabave. Iskusna u raznim sektorima poslovanja, najbolje se snalazi s brojkama te sa svakim poslovnim partnerom pronađe zajednički nazivnik. Pravi timski igrač, ne samo da Gruntovčanima osigurava da sve imaju nabavljeno, nego je i zadužena za dobru atmosferu u svakom trenutku.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/tim-3.png">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header6">Lorena Kramarić</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content6">
+                        <p class="accordion-content__p1 font-bold">
+                            Finance manager
+                        </p>
+                        <p class="accordion-content__p1">
+                            Lorena je naša voditeljica financija s 9 godina iskustva u radu s našim izvršnim direktorom. Njezina stručnost u financijskoj analizi, predviđanju i upravljanju rizicima vodila je financijske odluke naše tvrtke i pridonijela našem održivom rastu.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/tim-4.png">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header7">Pablo</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content7">
+                        <p class="accordion-content__p1 font-bold">
+                            Barketing manager
+                        </p>
+                        <p class="accordion-content__p1">
+                            Pablo, profesionalni labrador i kušač svoga ručka u uredu. Od uredskih obaveza preferira sudjelovanje na sastancima, a na Grunteku kupanje u lokvama i kopanje rupa. Obožava druženje s našim korisnicima i njihovim kućnim ljubimcima.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/tim-4.jpg">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header8">Antonio Sudar</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content8">
+                        <p class="accordion-content__p1 font-bold">
+                            COO
+                        </p>
+                        <p class="accordion-content__p1">
+                            Antonio Sudar
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/tim-4.jpg">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header9">Matea Milin</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content9">
+                        <p class="accordion-content__p1">
+                            Head of Customer Support
+                        </p>
+                        <p class="accordion-content__p1">
+                            Matea Milin
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm-2:mb-auto">
+                <img class="w-auto h-376 rounded-bl-3xl rounded-t-3xl mx-auto mb-4 sm-2:h-auto sm-2:w-full" src="./slike-gruntek/kontakt/tim-4.jpg">
+                <div class="max-w-323 mx-auto accordion-item sm-2:w-auto">
+                    <div class="flex flex-col items-center justify-center">
+                        <h2 class="accordion-header text-xl font-bold md:text-2xl" id="header10">Zoya Janžekovič</h2>
+                        <i class="fa-solid fa-angle-right text-xl pt-1"></i>
+                    </div>
+                    <div class="accordion-content hidden" id="content10">
+                        <p class="accordion-content__p1">
+                            Head of Service Support
+                        </p>
+                        <p class="accordion-content__p1">
+                            Zoya Janžekovič
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="text-2xl font-bold text-center mt-24 md:text-4xl">Gruntek u medijima</h2>
+
+        <div class="mt-8 grid grid-cols-1 sm-2:grid-cols-2 sm-2:gap-6 md:grid-cols-3 sm-2:w-full  lg-1:grid-cols-4">
+            <div><a href="https://www.poslovni.hr/hrvatska/model-koji-drasticno-rusi-trosak-logistike-trazi-odricanje-od-izvansezonskog-povrca-4379903" target="_blank"><img src="./slike-gruntek/kontakt/medij-1.png" alt=""></a></div>
+            <div><a href="https://novac.jutarnji.hr/novac/aktualno/mate-rimac-je-za-prvu-privatnu-investiciju-odabrao-prve-virtualne-vrtove-u-svijetu-gruntek-vrtove-kraj-cazme-15224006" target="_blank"><img src="./slike-gruntek/kontakt/medij-2.png" alt=""></a></div>
+            <div><a href="https://www.tportal.hr/biznis/clanak/intervju-tino-prosenik-gruntek-foto-20230304" target="_blank"><img src="./slike-gruntek/kontakt/medij-3.png" alt=""></a></div>
+        </div>
+
+        <div class="mt-20 text-primary lg-1:grid lg-1:grid-col-contact lg-1:gap-16">
+            <div>
+                <h2 class="text-2xl font-bold text-left mt-24 md:text-4xl lg-1:mt-0">Piši nam...</h2>
+                <p class="my-4">Rado ćemo odgovoriti na sva tvoja pitanja o Grunteku.</p>
+               <form>
+                    <div>
+                        <div class="flex flex-col gap-4 md:grid md:grid-cols-2 md:gap-6">
+                            <div>
+                                <p class="pl-7 pb-2">Ime *</p>
+                                <input class="bg-transparent border-3 border-primary rounded-full italic px-6 py-2 text-lg w-full" name="ime" placeholder="Ime" type="text">
+                            </div>
+                            <div>
+                                <p class="pl-7 pb-2">Prezime *</p>
+                                <input class="bg-transparent border-3 border-primary rounded-full italic px-6 py-2 text-lg w-full" name="prezime" placeholder="Prezime" type="text">
+                            </div>
+                            <div>
+                                <p class="pl-7 pb-2">E-mail *</p>
+                                <input class="bg-transparent border-3 border-primary rounded-full italic px-6 py-2 text-lg w-full" name="email" placeholder="E-mail" type="text">
+                            </div>
+                            <div>
+                                <p class="pl-7 pb-2">Broj telefona *</p>
+                                <input class="bg-transparent border-3 border-primary rounded-full italic px-6 py-2 text-lg w-full" name="telefon" placeholder="Broj telefona" type="text">
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="mt-10">
+                            <p class="pl-7 pb-2">Poruka *</p>
+                            <div class="border-3 border-primary rounded-3xl h-160"> 
+                                <input class="bg-transparent italic px-6 py-2 text-lg w-full" name="poruka" placeholder="poruka" type="text">
+                            </div>
+                        </div>
+            
+                        <div class="md:flex md:flex-row">
+                            <div class="md:order-last md:w-1/2">
+                                <div class="mt-6">
+                                    <label>
+                                        <input type="checkbox" id="terms-checkbox">
+                                        Pristajem da se proslijeđeni osobni podati upotrebljavaju, odnosno obrađuju u skladu s pravilima privatnosti.
+                                    </label>
+                                </div>
+                                
+                                <div class="my-6">
+                                    <label>
+                                        <input type="checkbox" id="terms-checkbox">
+                                        Želim se prijaviti na newsletter i primati novosti o Grunteku te ostalim temema o eko uzgoju i green livingu.
+                                    </label>
+                                </div>
+                            </div>
+                
+                            <div class="md:order-first md:w-1/2 md:mt-6">
+                                <button class="btn btn-9" type="submit">Pošalji</button>
+                            </div>
+                        </div>
+                    </div>
+               </form>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold text-left mt-16 mb-8 md:text-4xl lg-1:mt-0">Ili nas posjeti</h2>
+                <div class="md:flex md:flex-row md:gap-6 lg-1:flex-col">
+                    <div class="md:w-1/2 lg-1:w-full">
+                        <img class="rounded-bl-3xl rounded-t-3xl" src="./slike-gruntek/kontakt/last.jpg" alt="">
+                    </div>
+
+                    <div class="text-lg mt-8 md:w-1/2 md:mt-0 md:pl-6 lg-1:w-full lg-1:flex lg-1:flex-row lg-1:justify-between">
+                        <div class="mb-6 lg-1:w-5/12">
+                            <p class="font-bold">Čazma</p>
+                            <p>Vožarska 9</p>
+                            <p class="mb-6">Čazma</p>
+                            <p>Telefon: 01 6539476</p>
+                            <p>Pozive primamo radnim danom</p>
+                            <p>od 7:00 do 16:00.</p>
+                        </div>
+                        <div class="flex justify-start items-center lg-1:items-start">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d413.86798822531864!2d16.61815793540259!3d45.74792095328369!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47665ac7a3c0c7bb%3A0x7d802a3bcc7e8c7a!2zVm_Eh2Fyc2thIHVsLiA5LCA0MzI0MCwgxIxhem1h!5e0!3m2!1shr!2shr!4v1718326422732!5m2!1shr!2shr" class="rounded-full w-160 h-160" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+
+
+    <footer class="px-4 mt-20 mb-5 text-primary text-lg font-semibold lg:flex lg:flex-wrap lg:gap-10 lg-1:container-all">
+        <div class="w-full h-1 bg-primary mb-10"></div>
+    
+        <div class="lg:flex lg:items-center lg:justify-between lg:w-full">
+            <img class="mb-4 lg:h-auto lg:w-44 lg:mb-auto" src="./slike-gruntek/logo.png" alt="Moj Gruntek">
+    
+            <nav class="flex flex-col gap-3 w-full leading-6 mb-8 md:grid md:grid-cols-2 md:gap-x-44 md:w-4/5 md:mx-auto  lg:w-3/5 lg:gap-x-4 lg:ml-8 lg:justify-items-center">
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="pretplata.html">Pretplati se</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="gruntologija.html">Gruntologija</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="recepti.html">Moja kuhinja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="kontakt.html">Priča o Grunteku</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="tvrtke.html">Za moderne tvrtke i sretne zaposlenike. Benefit koji se svima isplati.</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="pitanja.html">Česta pitanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Pravila privatnosti</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="#">Opći uvjeti poslovanja</a>
+                <a class="md:w-1/2 hover:decoration-solid hover:underline" href="moj-vrt.html">Moj vrt</a>
+            </nav>
+    
+            <div class="flex flex-row justify-between border-3 border-primary rounded-full px-1 py-1 md:ml-auto md:w-1/2 lg:w-auto lg:mb-auto">
+                <input class="bg-transparent italic px-6" name="email" placeholder="E-mail za newsletter" type="text">
+                <div class="bg-primary flex justify-center items-center w-10 h-10 rounded-full">
+                    <i class="fa-solid fa-angle-right text-2xl text-white"></i>
+                </div>
+            </div>
+        </div>
+    
+        <div class="flex justify-between mt-10 lg:mt-0 lg:w-full lg:items-center">
+            <p id="copyright">© 2024 Gruntek.</p>
+            <div class="flex flex-row gap-4 text-xl">
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="hidden lg-2:fixed lg-2:top-36 lg-2:left-10 lg-2:flex lg-2:flex-col lg-2:gap-4 lg-2:items-center lg-2:justify-center-center lg-2:text-4xl lg-2:text-primary lg-2:transparent lg-2:w-20 lg-2:py-5 lg-2:rounded-full">
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="lg-2:text-5xl"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><img src="./slike-gruntek/ikona-fixed.png" alt=""></a>
+    </div>
+
+    <div class="fixed bottom-0 w-full bg-tomatoes flex justify-center border-t-1 border-primary md:hidden">
+        <div class=" text-white flex flex-row gap-8 py-2 sm-2:w-96 sm-2:justify-between">
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-phone"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-envelope"></i></div>
+            <div class="bg-primary rounded-full w-8 h-8 flex justify-center items-center"><i class="fa-solid fa-arrow-up"></i></div>
+        </div>
+    </div>
+    
+
+    <script src="script-2.js"></script>
+</body>
+</html>
